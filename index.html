@@ -1,0 +1,2947 @@
+<!doctype html>
+<html lang="ru" prefix="og: https://ogp.me/ns#" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- ====================================================================== -->
+    <!-- PRIMARY SEO METADATA (RUSSIAN BY DEFAULT FOR SOCIAL CRAWLERS)          -->
+    <!-- ====================================================================== -->
+    <title>
+      Klinciti — Готовая IT-платформа для клининговых компаний под ключ
+    </title>
+    <meta
+      name="description"
+      content="3 нативных приложения (Клиент, Клинер, Админ) под вашим брендом за 14 дней: чат в реальном времени, FCM Push, карты и контроль наличных, запуск под ключ."
+    />
+    <meta name="theme-color" content="#050914" />
+    <link rel="canonical" href="https://klinciti.ru/" />
+
+    <!-- ====================================================================== -->
+    <!-- OPEN GRAPH & MESSENGER PREVIEW (TELEGRAM · MAX · WHATSAPP · VK)        -->
+    <!-- Layout guaranteed: Large Image First -> Site Name -> Brief Description -->
+    <!-- NOTE: Host a 1200x630 JPG (< 300 KB) at https://klinciti.ru/og-preview.jpg -->
+    <!-- ====================================================================== -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://klinciti.ru/" />
+    <meta property="og:locale" content="ru_RU" />
+    <meta property="og:locale:alternate" content="en_US" />
+
+    <!-- 1. Large Banner Image First (1200x630 JPG for Telegram/MAX/WhatsApp/VK) -->
+    <meta property="og:image" content="https://klinciti.ru/og-preview.jpg" />
+    <meta
+      property="og:image:secure_url"
+      content="https://klinciti.ru/og-preview.jpg"
+    />
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta
+      property="og:image:alt"
+      content="Klinciti — 3 мобильных приложения для клинингового бизнеса под вашим брендом"
+    />
+    <link rel="image_src" href="https://klinciti.ru/og-preview.jpg" />
+    <meta property="vk:image" content="https://klinciti.ru/og-preview.jpg" />
+
+    <!-- 2. Site Name & Concise Headline -->
+    <meta property="og:site_name" content="Klinciti" />
+    <meta
+      property="og:title"
+      content="Klinciti — IT-платформа для клининга под ключ"
+    />
+
+    <!-- 3. Brief Site Description (concise so messengers never awkwardly truncate) -->
+    <meta
+      property="og:description"
+      content="3 приложения (Клиент, Клинер, Админ) под вашим брендом: живой чат, FCM Push, оплата картой и контроль наличных, двусторонние отзывы, хостинг и сторы."
+    />
+
+    <!-- Twitter / X & Telegram Large-Image Card Trigger (forces image on top) -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:url" content="https://klinciti.ru/" />
+    <meta
+      name="twitter:title"
+      content="Klinciti — IT-платформа для клининга под ключ"
+    />
+    <meta
+      name="twitter:description"
+      content="3 приложения (Клиент, Клинер, Админ) под вашим брендом: живой чат, FCM Push, карты и наличные, отзывы и запуск под ключ за 6 дней."
+    />
+    <meta name="twitter:image" content="https://klinciti.ru/og-preview.jpg" />
+    <meta
+      name="twitter:image:alt"
+      content="Klinciti — Готовая экосистема приложений для клининговых компаний"
+    />
+
+    <!-- Schema.org Microdata & JSON-LD for Rich Link Parsers & Search Engines -->
+    <meta
+      itemprop="name"
+      content="Klinciti — IT-платформа для клининга под ключ"
+    />
+    <meta
+      itemprop="description"
+      content="3 нативных приложения (Клиент, Клинер, Админ) под вашим брендом: чат, FCM Push, привязанные карты и контроль наличных, запуск под ключ."
+    />
+    <meta itemprop="image" content="https://klinciti.ru/og-preview.jpg" />
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "SoftwareApplication",
+        "name": "Klinciti",
+        "applicationCategory": "BusinessApplication",
+        "operatingSystem": "iOS, Android",
+        "url": "https://klinciti.ru/",
+        "image": "https://klinciti.ru/og-preview.jpg",
+        "description": "Готовая White-Label IT-платформа для клининговых компаний: 3 нативных приложения (Клиент, Клинер, Админ), чат в реальном времени, FCM-уведомления, привязанные карты и контроль наличных.",
+        "provider": {
+          "@type": "Organization",
+          "name": "Klinciti",
+          "email": "klinciti@yandex.ru",
+          "telephone": "+7-987-000-00-00"
+        }
+      }
+    </script>
+
+    <!-- Google Fonts: Manrope (Cyrillic Display) + Inter (Clean UI) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ["Inter", "system-ui", "-apple-system", "sans-serif"],
+              display: ["Manrope", "Inter", "system-ui", "sans-serif"],
+            },
+          },
+        },
+      };
+    </script>
+
+    <style>
+      html {
+        scroll-behavior: smooth;
+        font-family:
+          "Inter",
+          system-ui,
+          -apple-system,
+          sans-serif;
+      }
+
+      .font-display {
+        font-family: "Manrope", "Inter", system-ui, sans-serif;
+      }
+
+      /* Subtle obsidian architectural grid */
+      .bg-hero-grid {
+        background-image:
+          linear-gradient(
+            to right,
+            rgba(255, 255, 255, 0.04) 1px,
+            transparent 1px
+          ),
+          linear-gradient(
+            to bottom,
+            rgba(255, 255, 255, 0.04) 1px,
+            transparent 1px
+          );
+        background-size: 44px 44px;
+      }
+
+      /* Ambient floating aurora glows in Hero */
+      @keyframes auroraPulse {
+        0%,
+        100% {
+          transform: scale(1);
+          opacity: 0.22;
+        }
+        50% {
+          transform: scale(1.08);
+          opacity: 0.34;
+        }
+      }
+      .animate-aurora {
+        animation: auroraPulse 9s ease-in-out infinite;
+      }
+      .animate-aurora-delayed {
+        animation: auroraPulse 11s ease-in-out 1.2s infinite;
+      }
+
+      /* Kinetic rotating hero headline transitions */
+      .phrase-enter {
+        animation: phraseIn 0.45s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+      }
+      .phrase-exit {
+        animation: phraseOut 0.25s ease-in forwards;
+      }
+      @keyframes phraseIn {
+        from {
+          opacity: 0;
+          transform: translateY(16px);
+          filter: blur(6px);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0);
+          filter: blur(0);
+        }
+      }
+      @keyframes phraseOut {
+        from {
+          opacity: 1;
+          transform: translateY(0);
+          filter: blur(0);
+        }
+        to {
+          opacity: 0;
+          transform: translateY(-12px);
+          filter: blur(5px);
+        }
+      }
+
+      /* Smooth panel transitions for Simulator & Ecosystem tabs */
+      .panel-animate {
+        animation: panelSlideIn 0.28s cubic-bezier(0.16, 1, 0.3, 1);
+      }
+      @keyframes panelSlideIn {
+        from {
+          opacity: 0;
+          transform: translateY(10px);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+
+      /* Scroll reveal animations (Framer-like cubic-bezier easing) */
+      .reveal {
+        opacity: 0;
+        transform: translateY(20px);
+        transition:
+          opacity 0.55s cubic-bezier(0.16, 1, 0.3, 1),
+          transform 0.55s cubic-bezier(0.16, 1, 0.3, 1);
+      }
+      .reveal.visible {
+        opacity: 1;
+        transform: translateY(0);
+      }
+
+      /* Smooth card hover elevation */
+      .card-lift {
+        transition:
+          transform 0.25s cubic-bezier(0.16, 1, 0.3, 1),
+          box-shadow 0.25s ease,
+          border-color 0.25s ease;
+      }
+      .card-lift:hover {
+        transform: translateY(-4px);
+      }
+
+      /* Smooth Accordion animation using CSS grid rows */
+      .accordion-body {
+        display: grid;
+        grid-template-rows: 0fr;
+        transition: grid-template-rows 0.28s cubic-bezier(0.16, 1, 0.3, 1);
+      }
+      .accordion-body.open {
+        grid-template-rows: 1fr;
+      }
+      .accordion-inner {
+        overflow: hidden;
+      }
+    </style>
+  </head>
+
+  <body
+    class="min-h-screen bg-white text-slate-900 antialiased selection:bg-emerald-500 selection:text-white overflow-x-hidden"
+  >
+    <!-- ====================================================================== -->
+    <!-- 1. INTEGRATED HERO HEADER -> FIXED FROSTED HEADER ON SCROLL            -->
+    <!-- ====================================================================== -->
+    <header
+      id="siteHeader"
+      class="fixed top-0 left-0 right-0 z-50 transition-all duration-300 bg-transparent border-b border-transparent"
+    >
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex items-center justify-between h-16 sm:h-20">
+          <!-- Brand Logo (100% crisp before and after scroll) -->
+          <a
+            href="#"
+            class="flex items-center gap-2.5 group focus:outline-none"
+          >
+            <div
+              class="w-9 h-9 rounded-xl flex items-center justify-center shadow-md shrink-0"
+              style="
+                background: linear-gradient(135deg, #10b981 0%, #0d9488 100%);
+              "
+            >
+              <svg
+                class="w-5 h-5 text-white"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path
+                  d="m12 3-1.912 5.813a2 2 0 0 1-1.275 1.275L3 12l5.813 1.912a2 2 0 0 1 1.275 1.275L12 21l1.912-5.813a2 2 0 0 1 1.275-1.275L21 12l-5.813-1.912a2 2 0 0 1-1.275-1.275L12 3Z"
+                />
+                <path d="M5 3v4" />
+                <path d="M19 17v4" />
+                <path d="M3 5h4" />
+                <path d="M17 19h4" />
+              </svg>
+            </div>
+            <div class="flex flex-col">
+              <div class="flex items-center gap-1.5">
+                <span
+                  id="brandTitle"
+                  class="font-display font-extrabold text-xl tracking-tight leading-none transition-colors duration-300 text-white"
+                >
+                  Klinciti
+                </span>
+                <span
+                  id="brandBadge"
+                  class="px-1.5 py-0.5 rounded-md text-[10px] font-extrabold uppercase tracking-wider transition-colors duration-300 bg-emerald-400/20 text-emerald-300 border border-emerald-400/30"
+                >
+                  B2B
+                </span>
+              </div>
+              <span
+                id="brandTagline"
+                data-i18n="nav.tagline"
+                class="text-[10px] font-semibold uppercase tracking-[0.14em] mt-0.5 transition-colors duration-300 text-slate-300"
+              >
+                OS для клининга
+              </span>
+            </div>
+          </a>
+
+          <!-- Desktop Navigation -->
+          <nav
+            id="desktopNav"
+            class="hidden lg:flex items-center gap-7 text-sm font-semibold transition-colors duration-300 text-[#F8FAFC]"
+          >
+            <a
+              href="#ecosystem"
+              data-i18n="nav.ecosystem"
+              class="nav-link hover:text-emerald-300 transition-colors"
+              >3 приложения</a
+            >
+            <a
+              href="#workflow"
+              data-i18n="nav.workflow"
+              class="nav-link hover:text-emerald-300 transition-colors"
+              >Как это работает</a
+            >
+            <a
+              href="#features"
+              data-i18n="nav.features"
+              class="nav-link hover:text-emerald-300 transition-colors"
+              >Технологии</a
+            >
+            <a
+              href="#turnkey"
+              data-i18n="nav.provide"
+              class="nav-link hover:text-emerald-300 transition-colors"
+              >Под ключ</a
+            >
+            <a
+              href="#faq"
+              data-i18n="nav.faq"
+              class="nav-link hover:text-emerald-300 transition-colors"
+              >Вопросы</a
+            >
+          </nav>
+
+          <!-- Right Controls: RU|EN Switcher + CTA + Mobile Menu -->
+          <div class="flex items-center gap-2.5 sm:gap-3">
+            <div
+              id="langSwitcherWrap"
+              class="inline-flex items-center p-0.5 rounded-xl border text-xs font-bold transition-colors duration-300 bg-white/15 border-white/25 text-white backdrop-blur-md"
+            >
+              <button
+                type="button"
+                id="langRuBtn"
+                class="px-2.5 py-1 rounded-lg transition-all bg-white text-slate-950 shadow-sm"
+              >
+                RU
+              </button>
+              <button
+                type="button"
+                id="langEnBtn"
+                class="px-2.5 py-1 rounded-lg transition-all text-white/85 hover:text-white"
+              >
+                EN
+              </button>
+            </div>
+
+            <a
+              href="#contact"
+              class="hidden sm:inline-flex items-center gap-1.5 px-4 py-2.5 rounded-xl bg-emerald-400 hover:bg-emerald-300 text-slate-950 text-sm font-extrabold shadow-lg shadow-emerald-500/25 transition-all duration-200"
+            >
+              <span data-i18n="nav.cta">Запросить демо</span>
+              <svg
+                class="w-4 h-4"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2.2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M5 12h14" />
+                <path d="m12 5 7 7-7 7" />
+              </svg>
+            </a>
+
+            <button
+              id="mobileMenuBtn"
+              type="button"
+              aria-label="Открыть меню"
+              class="lg:hidden p-2 rounded-xl border transition-colors border-white/25 bg-white/10 text-white hover:bg-white/20"
+            >
+              <svg
+                id="menuIconOpen"
+                class="w-5 h-5"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <line x1="4" x2="20" y1="6" y2="6" />
+                <line x1="4" x2="20" y1="12" y2="12" />
+                <line x1="4" x2="20" y1="18" y2="18" />
+              </svg>
+              <svg
+                id="menuIconClose"
+                class="w-5 h-5 hidden"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M18 6 6 18" />
+                <path d="m6 6 12 12" />
+              </svg>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Scroll Progress Bar (Visible when scrolled) -->
+      <div
+        id="scrollProgressTrack"
+        class="h-[3px] w-full bg-transparent hidden overflow-hidden"
+      >
+        <div
+          id="scrollProgressBar"
+          class="h-full bg-gradient-to-r from-emerald-400 via-teal-400 to-cyan-400 origin-left"
+          style="transform: scaleX(0)"
+        ></div>
+      </div>
+
+      <!-- Mobile Navigation Drawer -->
+      <div
+        id="mobileMenu"
+        class="hidden lg:hidden bg-white border-b border-slate-200 shadow-xl"
+      >
+        <div class="px-4 py-4 flex flex-col gap-1 text-slate-800">
+          <a
+            href="#ecosystem"
+            data-i18n="nav.ecosystem"
+            class="mobile-nav-link px-3 py-2.5 rounded-xl text-sm font-semibold hover:bg-slate-50"
+            >3 приложения</a
+          >
+          <a
+            href="#workflow"
+            data-i18n="nav.workflow"
+            class="mobile-nav-link px-3 py-2.5 rounded-xl text-sm font-semibold hover:bg-slate-50"
+            >Как это работает</a
+          >
+          <a
+            href="#features"
+            data-i18n="nav.features"
+            class="mobile-nav-link px-3 py-2.5 rounded-xl text-sm font-semibold hover:bg-slate-50"
+            >Технологии</a
+          >
+          <a
+            href="#turnkey"
+            data-i18n="nav.provide"
+            class="mobile-nav-link px-3 py-2.5 rounded-xl text-sm font-semibold hover:bg-slate-50"
+            >Под ключ</a
+          >
+          <a
+            href="#faq"
+            data-i18n="nav.faq"
+            class="mobile-nav-link px-3 py-2.5 rounded-xl text-sm font-semibold hover:bg-slate-50"
+            >Вопросы</a
+          >
+          <a
+            href="#contact"
+            class="mobile-nav-link mt-2 inline-flex items-center justify-center gap-2 px-4 py-3 rounded-xl bg-emerald-500 text-slate-950 text-sm font-bold"
+          >
+            <span data-i18n="nav.cta">Запросить демо</span>
+            <svg
+              class="w-4 h-4"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2.2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M5 12h14" />
+              <path d="m12 5 7 7-7 7" />
+            </svg>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <!-- ====================================================================== -->
+      <!-- 2. DARK OBSIDIAN HERO + KINETIC ROTATING HEADLINE + ORDER SIMULATOR    -->
+      <!-- ====================================================================== -->
+      <section
+        class="relative pt-28 pb-20 sm:pt-36 sm:pb-28 bg-slate-950 text-white bg-hero-grid overflow-hidden"
+        style="
+          background: linear-gradient(
+            135deg,
+            #050914 0%,
+            #0b1528 52%,
+            #071e22 100%
+          );
+        "
+      >
+        <!-- Ambient Aurora Glows -->
+        <div
+          class="pointer-events-none absolute -top-28 -right-24 w-[520px] h-[520px] rounded-full bg-emerald-500/25 blur-[120px] animate-aurora"
+        ></div>
+        <div
+          class="pointer-events-none absolute -bottom-24 -left-24 w-[480px] h-[480px] rounded-full bg-cyan-500/20 blur-[120px] animate-aurora-delayed"
+        ></div>
+
+        <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="grid lg:grid-cols-12 gap-12 items-center">
+            <!-- Left Column: High-Contrast Catchy Sales Pitch -->
+            <div class="lg:col-span-6 space-y-6">
+              <div
+                class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/10 border border-white/20 backdrop-blur-md"
+              >
+                <span
+                  class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse shrink-0"
+                ></span>
+                <span
+                  data-i18n="hero.badge"
+                  class="text-xs font-semibold text-white"
+                >
+                  Платформа для клинингового бизнеса • Запуск под вашим брендом
+                  за 6 дней
+                </span>
+              </div>
+
+              <div class="space-y-1.5">
+                <h1
+                  class="font-display font-extrabold text-3xl sm:text-5xl lg:text-[50px] tracking-tight leading-[1.12] text-white"
+                >
+                  <span data-i18n="hero.titleLead" class="block text-white"
+                    >Ваш клининг на автопилоте:</span
+                  >
+                  <span
+                    class="block relative min-h-[2.4em] sm:min-h-[2.3em] mt-1"
+                  >
+                    <span
+                      id="rotatingPhrase"
+                      class="inline-block text-transparent bg-clip-text bg-gradient-to-r from-emerald-300 via-teal-200 to-cyan-300 phrase-enter"
+                    >
+                      ×2 к заказам без хаоса
+                    </span>
+                  </span>
+                </h1>
+              </div>
+
+              <p
+                data-i18n="hero.subtitle"
+                class="text-base sm:text-lg text-[#E2E8F0] leading-relaxed max-w-xl"
+              >
+                Klinciti объединяет приложение клиента, приложение клинера и
+                панель администратора в единую экосистему — от мгновенного
+                заказа и живого чата до привязанных карт, учёта наличных и
+                двусторонних отзывов.
+              </p>
+
+              <!-- Primary & Secondary CTAs -->
+              <div
+                class="flex flex-col sm:flex-row items-stretch sm:items-center gap-3.5 pt-1"
+              >
+                <a
+                  href="#contact"
+                  class="card-lift inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl bg-emerald-400 hover:bg-emerald-300 text-slate-950 font-extrabold text-sm sm:text-base shadow-lg shadow-emerald-500/25 transition-colors"
+                >
+                  <span data-i18n="hero.primaryCta">Запросить демо</span>
+                  <svg
+                    class="w-4 h-4"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2.4"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path d="M5 12h14" />
+                    <path d="m12 5 7 7-7 7" />
+                  </svg>
+                </a>
+                <a
+                  href="#ecosystem"
+                  class="card-lift inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl bg-white/10 hover:bg-white/20 text-white font-semibold text-sm sm:text-base border border-white/25 backdrop-blur-md transition-colors"
+                >
+                  <svg
+                    class="w-4 h-4 text-emerald-300"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <polygon points="12 2 2 7 12 12 22 7 12 2" />
+                    <polyline points="2 17 12 22 22 17" />
+                    <polyline points="2 12 12 17 22 12" />
+                  </svg>
+                  <span data-i18n="hero.secondaryCta"
+                    >Посмотреть 3 приложения</span
+                  >
+                </a>
+              </div>
+
+              <!-- 3 Glassmorphic KPI Highlight Chips -->
+              <div id="heroKpiChips" class="pt-2 flex flex-wrap gap-2.5"></div>
+            </div>
+
+            <!-- Right Column: High-Contrast Dark-Glass Order Lifecycle Simulator -->
+            <div class="lg:col-span-6">
+              <div
+                id="heroSimCard"
+                class="bg-slate-900/90 backdrop-blur-xl rounded-3xl border border-white/15 p-5 sm:p-6 shadow-2xl"
+              >
+                <!-- Simulator Top Bar -->
+                <div
+                  class="flex items-center justify-between gap-3 pb-4 border-b border-white/10"
+                >
+                  <div class="flex items-center gap-3 min-w-0">
+                    <div
+                      class="w-10 h-10 rounded-xl bg-emerald-500/20 border border-emerald-400/35 text-emerald-300 flex items-center justify-center shrink-0"
+                    >
+                      <svg
+                        class="w-5 h-5"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="2"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                      >
+                        <polygon
+                          points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"
+                        />
+                      </svg>
+                    </div>
+                    <div class="min-w-0">
+                      <div class="flex items-center gap-2 flex-wrap">
+                        <span
+                          id="simHeaderTitle"
+                          class="text-sm font-bold text-white"
+                          >Заказ #KL-4829</span
+                        >
+                        <span
+                          id="simStatusBadge"
+                          class="px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-emerald-500/20 text-emerald-300 border border-emerald-400/30"
+                        >
+                          1. Новый заказ
+                        </span>
+                      </div>
+                      <p
+                        id="simHeaderSub"
+                        class="text-xs text-slate-300 truncate mt-0.5"
+                      >
+                        Генеральная уборка 3-к квартиры · ул. Тверская, 18
+                      </p>
+                    </div>
+                  </div>
+                  <div class="text-right shrink-0">
+                    <div
+                      id="simPrice"
+                      class="text-sm font-extrabold text-white"
+                    >
+                      7 800 ₽
+                    </div>
+                    <div
+                      id="simPayout"
+                      class="text-[11px] font-semibold text-emerald-300"
+                    >
+                      Холд карты · 7 800 ₽
+                    </div>
+                  </div>
+                </div>
+
+                <!-- 4 Interactive Step Pills -->
+                <div
+                  id="simPills"
+                  class="grid grid-cols-4 gap-1.5 mt-4 p-1 rounded-2xl bg-slate-950/80 border border-white/10"
+                ></div>
+
+                <!-- Live Output Panel -->
+                <div id="simLivePanel" class="mt-4 min-h-[168px]"></div>
+
+                <!-- Progress Footer -->
+                <div class="mt-4 pt-3.5 border-t border-white/10">
+                  <div
+                    class="flex items-center justify-between text-[11px] font-semibold mb-1.5"
+                  >
+                    <span id="simSyncLabel" class="text-slate-300"
+                      >Синхронизация 3 приложений в реальном времени</span
+                    >
+                    <span id="simProgressText" class="text-emerald-300"
+                      >25%</span
+                    >
+                  </div>
+                  <div
+                    class="w-full h-1.5 bg-white/15 rounded-full overflow-hidden"
+                  >
+                    <div
+                      id="simProgressBar"
+                      class="h-full bg-gradient-to-r from-emerald-400 to-cyan-300 rounded-full transition-all duration-300"
+                      style="width: 25%"
+                    ></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ====================================================================== -->
+      <!-- 3. VALUE PROPOSITION STRIP (4 EXECUTIVE BENEFITS)                      -->
+      <!-- ====================================================================== -->
+      <section class="py-12 bg-slate-50 border-b border-slate-200/80">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div
+            id="benefitsGrid"
+            class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5 reveal"
+          ></div>
+        </div>
+      </section>
+
+      <!-- ====================================================================== -->
+      <!-- 4. INTERACTIVE 3-APP ECOSYSTEM SHOWCASE                                -->
+      <!-- ====================================================================== -->
+      <section id="ecosystem" class="py-20 sm:py-28 bg-white scroll-mt-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="max-w-3xl mx-auto text-center reveal">
+            <span
+              data-i18n="ecosystem.eyebrow"
+              class="inline-block text-xs font-bold uppercase tracking-[0.16em] text-emerald-600 mb-3"
+            >
+              Архитектура платформы
+            </span>
+            <h2
+              data-i18n="ecosystem.title"
+              class="font-display font-extrabold text-3xl sm:text-4xl text-slate-950 tracking-tight"
+            >
+              Три приложения — единый механизм
+            </h2>
+            <p
+              data-i18n="ecosystem.subtitle"
+              class="mt-3.5 text-base sm:text-lg text-slate-600"
+            >
+              У каждого участника свой удобный инструмент, а все статусы, чаты и
+              финансы синхронизируются мгновенно.
+            </p>
+          </div>
+
+          <!-- Tab Switcher -->
+          <div class="mt-10 flex justify-center reveal">
+            <div
+              id="ecoTabsWrap"
+              class="inline-flex flex-wrap justify-center gap-1.5 p-1.5 rounded-2xl bg-slate-100 border border-slate-200"
+              role="tablist"
+            ></div>
+          </div>
+
+          <!-- Active App Content + Phone Mockup -->
+          <div
+            class="mt-10 bg-slate-50 rounded-3xl border border-slate-200/90 p-6 sm:p-10 lg:p-12 shadow-sm reveal"
+          >
+            <div class="grid lg:grid-cols-12 gap-10 items-center">
+              <div id="ecoDetails" class="lg:col-span-7"></div>
+
+              <!-- Mobile Device Frame -->
+              <div class="lg:col-span-5 flex justify-center">
+                <div
+                  class="w-full max-w-[310px] rounded-[2.4rem] bg-slate-950 p-3 shadow-2xl border-4 border-slate-800"
+                >
+                  <div
+                    class="w-24 h-4 bg-slate-900 rounded-full mx-auto mb-2.5"
+                  ></div>
+                  <div
+                    id="ecoMockup"
+                    class="rounded-[1.6rem] overflow-hidden min-h-[430px] flex flex-col bg-slate-50"
+                  ></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ====================================================================== -->
+      <!-- 5. END-TO-END WORKFLOW (4-STEP TIMELINE)                               -->
+      <!-- ====================================================================== -->
+      <section
+        id="workflow"
+        class="py-20 sm:py-28 bg-slate-50 border-y border-slate-200/80 scroll-mt-16"
+      >
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="max-w-3xl mx-auto text-center reveal">
+            <span
+              data-i18n="workflow.eyebrow"
+              class="inline-block text-xs font-bold uppercase tracking-[0.16em] text-emerald-600 mb-3"
+            >
+              Сквозная автоматизация
+            </span>
+            <h2
+              data-i18n="workflow.title"
+              class="font-display font-extrabold text-3xl sm:text-4xl text-slate-950 tracking-tight"
+            >
+              Как легко управлять бизнесом от заявки до оплаты
+            </h2>
+            <p
+              data-i18n="workflow.subtitle"
+              class="mt-3.5 text-base sm:text-lg text-slate-600"
+            >
+              Забудьте про таблицы, потерянные звонки и ручной пересчет
+              наличных. Каждый этап проходит прозрачно и автоматически.
+            </p>
+          </div>
+
+          <div class="mt-14 relative reveal">
+            <div
+              class="hidden lg:block absolute top-11 left-[12%] right-[12%] h-0.5 bg-gradient-to-r from-slate-200 via-emerald-300 to-emerald-500"
+            ></div>
+            <div
+              id="workflowGrid"
+              class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6"
+            ></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ====================================================================== -->
+      <!-- 6. SIGNATURE CAPABILITIES BENTO GRID (4 RICH VISUAL CARDS)             -->
+      <!-- ====================================================================== -->
+      <section id="features" class="py-20 sm:py-28 bg-white scroll-mt-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="max-w-3xl mx-auto text-center reveal">
+            <span
+              data-i18n="features.eyebrow"
+              class="inline-block text-xs font-bold uppercase tracking-[0.16em] text-emerald-600 mb-3"
+            >
+              Ключевые технологии Klinciti
+            </span>
+            <h2
+              data-i18n="features.title"
+              class="font-display font-extrabold text-3xl sm:text-4xl text-slate-950 tracking-tight"
+            >
+              Всё для коммуникации, доверия и контроля выручки
+            </h2>
+            <p
+              data-i18n="features.subtitle"
+              class="mt-3.5 text-base sm:text-lg text-slate-600"
+            >
+              Критически важные модули для клинингового бизнеса уже встроены в
+              ядро платформы и проверены в бою.
+            </p>
+          </div>
+
+          <div
+            id="featuresGrid"
+            class="mt-14 grid md:grid-cols-2 gap-6 lg:gap-8 reveal"
+          ></div>
+        </div>
+      </section>
+
+      <!-- ====================================================================== -->
+      <!-- 7. TURNKEY DELIVERY & PARTNERSHIP (DARK EXECUTIVE SECTION)             -->
+      <!-- ====================================================================== -->
+      <section
+        id="turnkey"
+        class="py-20 sm:py-28 bg-[#08101E] text-white bg-hero-grid relative overflow-hidden scroll-mt-16"
+        style="background: linear-gradient(180deg, #060c18 0%, #0a1426 100%)"
+      >
+        <div
+          class="pointer-events-none absolute top-0 right-1/4 w-[460px] h-[460px] rounded-full bg-emerald-500/10 blur-[110px]"
+        ></div>
+
+        <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="max-w-3xl reveal">
+            <span
+              data-i18n="provide.eyebrow"
+              class="inline-block text-xs font-bold uppercase tracking-[0.16em] text-emerald-400 mb-3"
+            >
+              Запуск под ключ
+            </span>
+            <h2
+              data-i18n="provide.title"
+              class="font-display font-extrabold text-3xl sm:text-4xl text-white tracking-tight"
+            >
+              Что мы предоставляем клининговой компании
+            </h2>
+            <p
+              data-i18n="provide.subtitle"
+              class="mt-4 text-base sm:text-lg text-slate-300 leading-relaxed"
+            >
+              Вам не нужно нанимать штат программистов. Мы берем на себя
+              кастомизацию, серверы, публикацию в магазинах приложений и
+              постоянную поддержку.
+            </p>
+          </div>
+
+          <div
+            id="provideGrid"
+            class="mt-14 grid sm:grid-cols-2 lg:grid-cols-3 gap-6 reveal"
+          ></div>
+        </div>
+      </section>
+
+      <!-- ====================================================================== -->
+      <!-- 8. FAQ ACCORDION                                                       -->
+      <!-- ====================================================================== -->
+      <section
+        id="faq"
+        class="py-20 sm:py-24 bg-slate-50 border-b border-slate-200/80 scroll-mt-16"
+      >
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="text-center reveal">
+            <span
+              data-i18n="faq.eyebrow"
+              class="inline-block text-xs font-bold uppercase tracking-[0.16em] text-emerald-600 mb-3"
+            >
+              Частые вопросы
+            </span>
+            <h2
+              data-i18n="faq.title"
+              class="font-display font-extrabold text-3xl sm:text-4xl text-slate-950 tracking-tight"
+            >
+              Ответы на главные вопросы собственников
+            </h2>
+            <p data-i18n="faq.subtitle" class="mt-3 text-base text-slate-600">
+              Прозрачные условия по срокам запуска, владению данными, оплатам и
+              сопровождению.
+            </p>
+          </div>
+
+          <div id="faqList" class="mt-10 space-y-3 reveal"></div>
+        </div>
+      </section>
+
+      <!-- ====================================================================== -->
+      <!-- 9. DIRECT EMAIL & PHONE CONTACT SECTION (#contact)                     -->
+      <!-- ====================================================================== -->
+      <section id="contact" class="py-20 sm:py-28 bg-white scroll-mt-16">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="text-center max-w-3xl mx-auto reveal">
+            <span
+              data-i18n="contact.eyebrow"
+              class="inline-block text-xs font-bold uppercase tracking-[0.16em] text-emerald-600 mb-3"
+            >
+              Свяжитесь с нами для живого демо
+            </span>
+            <h2
+              data-i18n="contact.title"
+              class="font-display font-extrabold text-3xl sm:text-4xl text-slate-950 tracking-tight"
+            >
+              Готовы увидеть Klinciti в действии?
+            </h2>
+            <p
+              data-i18n="contact.subtitle"
+              class="mt-4 text-base sm:text-lg text-slate-600 leading-relaxed"
+            >
+              Напишите на почту или позвоните напрямую — мы проведём
+              персональное 20-минутное живое демо всех 3 приложений и подготовим
+              расчёт под вашу клининговую компанию.
+            </p>
+          </div>
+
+          <!-- Two Prominent Direct Contact Cards -->
+          <div class="mt-12 grid md:grid-cols-2 gap-6 reveal">
+            <!-- Email Card -->
+            <div
+              class="card-lift rounded-3xl bg-slate-50 border border-slate-200 p-6 sm:p-8 shadow-sm hover:shadow-md flex flex-col justify-between"
+            >
+              <div>
+                <div
+                  class="w-12 h-12 rounded-2xl bg-emerald-100 text-emerald-700 flex items-center justify-center mb-5"
+                >
+                  <svg
+                    class="w-6 h-6"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <rect width="20" height="16" x="2" y="4" rx="2" />
+                    <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+                  </svg>
+                </div>
+                <div
+                  data-i18n="contact.emailLabel"
+                  class="text-xs font-bold uppercase tracking-wider text-slate-500"
+                >
+                  Напишите на почту для демо
+                </div>
+                <a
+                  id="emailDirectLink"
+                  href="mailto:klinciti@yandex.ru?subject=%D0%97%D0%B0%D0%BF%D1%80%D0%BE%D1%81%20%D0%B4%D0%B5%D0%BC%D0%BE%20Klinciti"
+                  class="mt-2 block font-display font-extrabold text-2xl sm:text-3xl text-slate-950 hover:text-emerald-700 transition-colors break-all"
+                >
+                  klinciti@yandex.ru
+                </a>
+              </div>
+
+              <div class="mt-6 flex flex-wrap gap-3">
+                <a
+                  id="emailBtnLink"
+                  href="mailto:klinciti@yandex.ru?subject=%D0%97%D0%B0%D0%BF%D1%80%D0%BE%D1%81%20%D0%B4%D0%B5%D0%BC%D0%BE%20Klinciti"
+                  class="flex-1 min-w-[150px] inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl bg-slate-950 hover:bg-slate-800 text-white text-sm font-bold transition-colors"
+                >
+                  <svg
+                    class="w-4 h-4 text-emerald-400"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <rect width="20" height="16" x="2" y="4" rx="2" />
+                    <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+                  </svg>
+                  <span data-i18n="contact.emailAction">Написать письмо</span>
+                </a>
+                <button
+                  type="button"
+                  id="copyEmailBtn"
+                  class="inline-flex items-center justify-center gap-2 px-4 py-3 rounded-xl border text-sm font-bold transition-all bg-white border-slate-200 text-slate-700 hover:border-slate-300"
+                >
+                  <svg
+                    class="w-4 h-4 copy-icon"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <rect width="14" height="14" x="8" y="8" rx="2" ry="2" />
+                    <path
+                      d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"
+                    />
+                  </svg>
+                  <svg
+                    class="w-4 h-4 check-icon hidden"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2.5"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path d="M20 6 9 17l-5-5" />
+                  </svg>
+                  <span class="copy-label">Скопировать</span>
+                </button>
+              </div>
+            </div>
+
+            <!-- Phone Card -->
+            <div
+              class="card-lift rounded-3xl bg-slate-50 border border-slate-200 p-6 sm:p-8 shadow-sm hover:shadow-md flex flex-col justify-between"
+            >
+              <div>
+                <div
+                  class="w-12 h-12 rounded-2xl bg-blue-100 text-blue-700 flex items-center justify-center mb-5"
+                >
+                  <svg
+                    class="w-6 h-6"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path
+                      d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"
+                    />
+                  </svg>
+                </div>
+                <div
+                  data-i18n="contact.phoneLabel"
+                  class="text-xs font-bold uppercase tracking-wider text-slate-500"
+                >
+                  Позвоните нам напрямую
+                </div>
+                <a
+                  href="tel:+79870000000"
+                  class="mt-2 block font-display font-extrabold text-2xl sm:text-3xl text-slate-950 hover:text-blue-700 transition-colors"
+                >
+                  +7 (987) 000 00-00
+                </a>
+              </div>
+
+              <div class="mt-6 flex flex-wrap gap-3">
+                <a
+                  href="tel:+79870000000"
+                  class="flex-1 min-w-[150px] inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-slate-950 text-sm font-extrabold transition-colors"
+                >
+                  <svg
+                    class="w-4 h-4"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2.2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path
+                      d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"
+                    />
+                  </svg>
+                  <span data-i18n="contact.phoneAction">Позвонить</span>
+                </a>
+                <button
+                  type="button"
+                  id="copyPhoneBtn"
+                  class="inline-flex items-center justify-center gap-2 px-4 py-3 rounded-xl border text-sm font-bold transition-all bg-white border-slate-200 text-slate-700 hover:border-slate-300"
+                >
+                  <svg
+                    class="w-4 h-4 copy-icon"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <rect width="14" height="14" x="8" y="8" rx="2" ry="2" />
+                    <path
+                      d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"
+                    />
+                  </svg>
+                  <svg
+                    class="w-4 h-4 check-icon hidden"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2.5"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path d="M20 6 9 17l-5-5" />
+                  </svg>
+                  <span class="copy-label">Скопировать</span>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- 3-Item Demo Highlights Strip + SLA Badge -->
+          <div
+            class="mt-8 rounded-2xl bg-slate-950 text-white p-5 sm:p-6 reveal"
+            style="
+              background: linear-gradient(135deg, #060d1a 0%, #0d1b32 100%);
+            "
+          >
+            <div
+              id="demoHighlightsGrid"
+              class="grid sm:grid-cols-3 gap-4 pb-5 border-b border-white/10"
+            ></div>
+            <div
+              class="pt-4 flex items-center justify-center gap-2 text-xs sm:text-sm font-semibold text-emerald-300"
+            >
+              <svg
+                class="w-4 h-4 shrink-0"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <circle cx="12" cy="12" r="10" />
+                <polyline points="12 6 12 12 16 14" />
+              </svg>
+              <span data-i18n="contact.slaBadge"
+                >Отвечаем за 30 минут • Пн–Вс, 09:00–21:00 МСК</span
+              >
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ====================================================================== -->
+    <!-- 10. CLEAN DARK FOOTER WITH DIRECT CONTACTS                             -->
+    <!-- ====================================================================== -->
+    <footer
+      class="bg-[#060D1A] text-slate-400 border-t border-white/10"
+      style="background: #050914"
+    >
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16">
+        <div
+          class="grid sm:grid-cols-2 lg:grid-cols-4 gap-8 pb-10 border-b border-white/10"
+        >
+          <div class="lg:col-span-2 space-y-3">
+            <a href="#" class="inline-flex items-center gap-2.5">
+              <div
+                class="w-8 h-8 rounded-lg flex items-center justify-center"
+                style="
+                  background: linear-gradient(135deg, #10b981 0%, #0d9488 100%);
+                "
+              >
+                <svg
+                  class="w-4 h-4 text-white"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path
+                    d="m12 3-1.912 5.813a2 2 0 0 1-1.275 1.275L3 12l5.813 1.912a2 2 0 0 1 1.275 1.275L12 21l1.912-5.813a2 2 0 0 1 1.275-1.275L21 12l-5.813-1.912a2 2 0 0 1-1.275-1.275L12 3Z"
+                  />
+                </svg>
+              </div>
+              <span class="font-display font-extrabold text-lg text-white"
+                >Klinciti</span
+              >
+            </a>
+            <p
+              data-i18n="footer.desc"
+              class="text-sm text-slate-300 max-w-md leading-relaxed"
+            >
+              Готовая White-Label IT-платформа для клининговых компаний: 3
+              нативных приложения, чат, FCM-уведомления, карты и контроль
+              наличных, запуск под ключ.
+            </p>
+          </div>
+
+          <div>
+            <h4
+              data-i18n="footer.col1"
+              class="text-xs font-bold uppercase tracking-wider text-white mb-3"
+            >
+              Платформа
+            </h4>
+            <ul class="space-y-2 text-sm">
+              <li>
+                <a
+                  href="#ecosystem"
+                  data-i18n="nav.ecosystem"
+                  class="hover:text-emerald-400 transition-colors"
+                  >3 приложения</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#workflow"
+                  data-i18n="nav.workflow"
+                  class="hover:text-emerald-400 transition-colors"
+                  >Как это работает</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#features"
+                  data-i18n="nav.features"
+                  class="hover:text-emerald-400 transition-colors"
+                  >Технологии</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#turnkey"
+                  data-i18n="nav.provide"
+                  class="hover:text-emerald-400 transition-colors"
+                  >Под ключ</a
+                >
+              </li>
+            </ul>
+          </div>
+
+          <div>
+            <h4
+              data-i18n="footer.col2"
+              class="text-xs font-bold uppercase tracking-wider text-white mb-3"
+            >
+              Контакты
+            </h4>
+            <ul class="space-y-2.5 text-sm">
+              <li>
+                <a
+                  href="mailto:klinciti@yandex.ru?subject=%D0%97%D0%B0%D0%BF%D1%80%D0%BE%D1%81%20%D0%B4%D0%B5%D0%BC%D0%BE%20Klinciti"
+                  class="inline-flex items-center gap-2 text-slate-200 hover:text-emerald-400 transition-colors"
+                >
+                  <svg
+                    class="w-4 h-4 text-emerald-400 shrink-0"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <rect width="20" height="16" x="2" y="4" rx="2" />
+                    <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+                  </svg>
+                  <span>klinciti@yandex.ru</span>
+                </a>
+              </li>
+              <li>
+                <a
+                  href="tel:+79870000000"
+                  class="inline-flex items-center gap-2 text-slate-200 hover:text-emerald-400 transition-colors"
+                >
+                  <svg
+                    class="w-4 h-4 text-emerald-400 shrink-0"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path
+                      d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"
+                    />
+                  </svg>
+                  <span>+7 (987) 000 00-00</span>
+                </a>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <div
+          class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-400"
+        >
+          <p data-i18n="footer.copy">© 2026 Klinciti. Все права защищены.</p>
+          <p data-i18n="footer.tech">
+            iOS · Android · RuStore · AppGallery · 152-ФЗ
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- ====================================================================== -->
+    <!-- INTERACTIVE ENGINE (RU/EN I18N, KINETIC HERO, SIMULATOR, MOCKUPS, FAQ) -->
+    <!-- ====================================================================== -->
+    <script>
+      (function () {
+        "use strict";
+
+        // ====================================================================
+        // 1. BILINGUAL DICTIONARY (DEFAULT: RUSSIAN 'ru', OPTIONAL: 'en')
+        // ====================================================================
+        const CONTENT = {
+          ru: {
+            pageTitle:
+              "Klinciti — Готовая IT-платформа для клининговых компаний под ключ",
+            nav: {
+              tagline: "OS для клининга",
+              ecosystem: "3 приложения",
+              workflow: "Как это работает",
+              features: "Технологии",
+              provide: "Под ключ",
+              faq: "Вопросы",
+              cta: "Запросить демо",
+            },
+            hero: {
+              badge:
+                "№1 Платформа для клинингового бизнеса • Запуск под вашим брендом за 14 дней",
+              titleLead: "Ваш клининг на автопилоте:",
+              rotatingPhrases: [
+                "×2 к заказам без хаоса",
+                "0% потерь наличных и чаевых",
+                "Контроль клинеров в реальном времени",
+                "Ваши приложения в App Store и RuStore",
+              ],
+              subtitle:
+                "Klinciti объединяет приложение клиента, приложение клинера и панель администратора в единую экосистему — от мгновенного заказа и живого чата до привязанных карт, учёта наличных и двусторонних отзывов.",
+              primaryCta: "Запросить демо",
+              secondaryCta: "Посмотреть 3 приложения",
+              kpiChips: [
+                "3 приложения • iOS & Android",
+                "Чат + FCM Push • < 1 сек",
+                "Карты & Наличные • Полный учёт",
+              ],
+              simHeaderTitle: "Заказ #KL-4829",
+              simHeaderSub:
+                "Генеральная уборка 3-к квартиры · ул. Тверская, 18",
+              simPrice: "7 800 ₽",
+              simSyncLabel: "Синхронизация 3 приложений в реальном времени",
+              simSteps: [
+                {
+                  short: "1. Заказ",
+                  badge: "1. Новый заказ",
+                  payout: "Холд карты · 7 800 ₽",
+                  progress: 25,
+                  pushTitle: "FCM Push → Клинерам и Админу",
+                  pushActor: "Клиент · 13:12",
+                  pushBody:
+                    "Оформлена генеральная уборка 3-к квартиры с 4 фото объекта. Привязанная карта Мир •••• 4242 готова к оплате.",
+                  metrics: [
+                    { label: "Оформление", val: "48 сек" },
+                    { label: "Фото объекта", val: "4 фото" },
+                    { label: "Оплата", val: "Мир •••• 4242" },
+                  ],
+                },
+                {
+                  short: "2. Работа",
+                  badge: "2. Клинер на объекте",
+                  payout: "В работе · 7 800 ₽",
+                  progress: 50,
+                  pushTitle: "Чат + FCM → Клиенту",
+                  pushActor: "Клинер · 15:40",
+                  pushBody:
+                    "Елена М. (4.9★) приняла заказ за 18 сек, приступила к уборке и загрузила 6 фотоотчётов ПОСЛЕ.",
+                  metrics: [
+                    { label: "Принятие", val: "18 сек" },
+                    { label: "Фото ПОСЛЕ", val: "6 шт." },
+                    { label: "Чат в системе", val: "Активен ✓" },
+                  ],
+                },
+                {
+                  short: "3. Оплата",
+                  badge: "3. Оплата проведена",
+                  payout: "Комиссия +1 560 ₽",
+                  progress: 75,
+                  pushTitle: "Авторасчёт → Кошелёк и Касса",
+                  pushActor: "Биллинг · 16:15",
+                  pushBody:
+                    "Списано 7 800 ₽ с карты (или подтверждены наличные с обеих сторон). Клинеру: 6 240 ₽ · Компании: 1 560 ₽.",
+                  metrics: [
+                    { label: "Оплачено", val: "7 800 ₽" },
+                    { label: "Клинеру", val: "6 240 ₽" },
+                    { label: "Компании", val: "1 560 ₽" },
+                  ],
+                },
+                {
+                  short: "4. Отзыв",
+                  badge: "4. Отзыв и аудит",
+                  payout: "Закрыт ✓",
+                  progress: 100,
+                  pushTitle: "Двусторонний отзыв → Админ",
+                  pushActor: "Контроль · 16:22",
+                  pushBody:
+                    "Опубликован взаимный отзыв 5.0★. В аудите сохранены устройство клиента, версия ОС, IP и история статусов.",
+                  metrics: [
+                    { label: "Оценка", val: "5.0 ★ / 5.0 ★" },
+                    { label: "Аудит-лог", val: "Записан ✓" },
+                    { label: "Споры", val: "0 открыто" },
+                  ],
+                },
+              ],
+            },
+            benefits: [
+              {
+                title: "3 приложения в одной экосистеме",
+                desc: "Клиент · Мастер · Админ работают синхронно на единой платформе.",
+              },
+              {
+                title: "0% утечки клиентов",
+                desc: "Встроенный чат скрывает личные номера телефонов от прямых сделок.",
+              },
+              {
+                title: "100% прозрачность оплат",
+                desc: "Привязанные карты, СБП и двусторонний контроль наличных и комиссий.",
+              },
+              {
+                title: "Запуск под ключ",
+                desc: "Кастомизация, настройка серверов, публикация в сторах и поддержка 24/7.",
+              },
+            ],
+            ecosystem: {
+              eyebrow: "Архитектура платформы",
+              title: "Три приложения — единый механизм",
+              subtitle:
+                "У каждого участника свой удобный инструмент, а все статусы, чаты и финансы синхронизируются мгновенно.",
+              tabs: [
+                {
+                  id: "customer",
+                  label: "Приложение клиента",
+                  badge: "Customer App · iOS и Android",
+                  title:
+                    "Заказ уборки за 60 секунд и полный комфорт для клиента",
+                  desc: "Премиальный клиентский сервис, который повышает конверсию в повторные заказы без звонков диспетчеру.",
+                  points: [
+                    {
+                      title: "Заказ за 60 секунд с фото",
+                      text: "Выбор категорий уборки, адреса, времени и загрузка фото объекта.",
+                    },
+                    {
+                      title: "Прозрачная цена и выбор оплаты",
+                      text: "Привязанные карты, СБП или наличные с подтверждением в приложении.",
+                    },
+                    {
+                      title: "Чат с мастером и Push-статусы",
+                      text: "Мгновенные уведомления о назначении, выезде и завершении уборки.",
+                    },
+                    {
+                      title: "История и оценка уборки",
+                      text: "Просмотр фотоотчета ПОСЛЕ, чеки и быстрая оценка работы мастера.",
+                    },
+                  ],
+                },
+                {
+                  id: "worker",
+                  label: "Приложение клинера",
+                  badge: "Worker App · iOS и Android",
+                  title: "Мгновенные заказы, фотоотчеты и понятный кошелек",
+                  desc: "Удобный рабочий инструмент для клинеров: ускоряет выход на смену, фиксирует качество и исключает споры по выплатам.",
+                  points: [
+                    {
+                      title: "Лента заказов и срочные Push",
+                      text: "Принятие доступных заказов в 1 клик по геолокации и рассылкам.",
+                    },
+                    {
+                      title: "Фотоотчет ПОСЛЕ прямо в заказе",
+                      text: "Обязательная загрузка фото выполненной уборки защищает от споров.",
+                    },
+                    {
+                      title: "Кошелек и учет наличных/комиссий",
+                      text: "Прозрачный баланс выплат, принятых наличных и комиссии компании.",
+                    },
+                    {
+                      title: "Рейтинг и ответы на отзывы",
+                      text: "Мотивация на высокий сервис, встроенный чат и обратная связь.",
+                    },
+                  ],
+                },
+                {
+                  id: "admin",
+                  label: "Панель администратора",
+                  badge: "Admin App · Центр управления",
+                  title: "Полный контроль бизнеса с экрана смартфона",
+                  desc: "Управляйте диспетчеризацией, финансами, модерацией мастеров и безопасностью из выделенного мобильного приложения.",
+                  points: [
+                    {
+                      title: "Назначение мастеров и Push-рассылки",
+                      text: "Ручное распределение или массовая SLA-рассылка свободным клинерам.",
+                    },
+                    {
+                      title: "Финансовая аналитика и споры",
+                      text: "Контроль выручки, возвратов, комиссий с наличных и арбитраж.",
+                    },
+                    {
+                      title: "Модерация и статусы мастеров",
+                      text: "Проверка анкет, документов и мгновенная блокировка/допуск.",
+                    },
+                    {
+                      title: "Аудит действий и устройств",
+                      text: "Полная хронология заказа, модель телефона, версия ОС и IP входов.",
+                    },
+                  ],
+                },
+              ],
+            },
+            workflow: {
+              eyebrow: "Сквозная автоматизация",
+              title: "Как легко управлять бизнесом от заявки до оплаты",
+              subtitle:
+                "Забудьте про таблицы, потерянные звонки и ручной пересчет наличных. Каждый этап проходит прозрачно и автоматически.",
+              steps: [
+                {
+                  num: "01",
+                  title: "Клиент создает заказ",
+                  desc: "Выбирает услуги, указывает адрес, дату и прикрепляет фото объекта за минуту.",
+                },
+                {
+                  num: "02",
+                  title: "Назначение мастера",
+                  desc: "Диспетчер или система назначает исполнителя — мгновенный FCM Push на телефон.",
+                },
+                {
+                  num: "03",
+                  title: "Выполнение и оплата",
+                  desc: "Чат в приложении, фотоотчет ПОСЛЕ, автосписание с карты или двустороннее подтверждение наличных.",
+                },
+                {
+                  num: "04",
+                  title: "Отзывы и контроль",
+                  desc: "Двусторонние оценки, финансовая аналитика и автоматический рост повторных заказов.",
+                },
+              ],
+            },
+            features: {
+              eyebrow: "Ключевые технологии Klinciti",
+              title: "Всё для коммуникации, доверия и контроля выручки",
+              subtitle:
+                "Критически важные модули для клинингового бизнеса уже встроены в ядро платформы и проверены в бою.",
+              cards: [
+                {
+                  title: "Чат в реальном времени",
+                  tag: "WebSockets · Статусы прочтения · Защита базы",
+                  desc: "Мгновенный обмен сообщениями и фото между клиентом, мастером и поддержкой. Скрытые номера телефонов защищают вашу базу от увода клиентов мимо компании.",
+                },
+                {
+                  title: "FCM Push и In-App уведомления",
+                  tag: "iOS и Android · Срочные каналы · Deep-Link",
+                  desc: "Гарантированная доставка срочных и общих оповещений (новые заказы, выезд мастера, оплата, чат) даже в фоновом режиме и без дублирования.",
+                },
+                {
+                  title: "Привязанные карты и контроль наличных",
+                  tag: "Эквайринг · СБП · Двусторонние наличные",
+                  desc: "Онлайн-оплата картой / СБП и защищенный сценарий наличных с подтверждением мастера и клиента и автоматическим списанием комиссии компании.",
+                },
+                {
+                  title: "Двусторонняя система отзывов",
+                  tag: "Оценки · Официальные ответы · Апелляции",
+                  desc: "Клиент оценивает уборку, мастер и компания публикуют официальные ответы, а встроенный механизм апелляций защищает рейтинг от недобросовестных оценок.",
+                },
+              ],
+            },
+            provide: {
+              eyebrow: "Запуск под ключ",
+              title: "Что мы предоставляем клининговой компании",
+              subtitle:
+                "Вам не нужно нанимать штат программистов. Мы берем на себя кастомизацию, серверы, публикацию в магазинах приложений и постоянную поддержку.",
+              items: [
+                {
+                  title: "Кастомизация под ваш бренд и процессы",
+                  desc: "White-Label дизайн (ваш логотип, цвета, название), настройка категорий уборки, тарифов, комиссий и любых доработок по вашему ТЗ.",
+                },
+                {
+                  title: "Полноценная поддержка 24/7",
+                  desc: "Выделенное техническое сопровождение, мониторинг стабильности, оперативное решение любых вопросов и выпуск обновлений.",
+                },
+                {
+                  title: "Настройка хостинга и серверов",
+                  desc: "Развертывание на вашем VPS/облаке: Node.js/Fastify, PostgreSQL, Redis, S3/MinIO, Nginx, SSL, автобэкапы и готовность к 152-ФЗ.",
+                },
+                {
+                  title: "Публикация в магазинах приложений",
+                  desc: "Подготовка карточек, скриншотов и полное прохождение модерации в Apple App Store, Google Play, RuStore и Huawei AppGallery.",
+                },
+                {
+                  title: "Платежи, SMS и интеграции",
+                  desc: "Подключение российского эквайринга (Т-Банк, ЮKassa, СБП), SMS-подтверждений, карт и авторизации через Яндекс ID и VK ID.",
+                },
+                {
+                  title: "Безопасность, аудит и обучение",
+                  desc: "Защита от фрода, контроль устройств входа, обучение ваших диспетчеров и передача подробных инструкций для команды.",
+                },
+              ],
+            },
+            faq: {
+              eyebrow: "Частые вопросы",
+              title: "Ответы на главные вопросы собственников",
+              subtitle:
+                "Прозрачные условия по срокам запуска, владению данными, оплатам и сопровождению.",
+              items: [
+                {
+                  q: "Какие сроки запуска платформы под ключ?",
+                  a: "Поскольку все 3 приложения и серверная часть Klinciti уже готовы и отлажены, брендирование под вашу компанию, настройка хостинга, интеграция оплат и подача в сторы занимают в среднем 2–3 недели.",
+                },
+                {
+                  q: "Насколько глубоко можно кастомизировать приложения?",
+                  a: "Мы полностью адаптируем визуал под ваш бренд (логотип, фирменные цвета, название), настраиваем ваши услуги, калькулятор стоимости, процент комиссии и реализуем любые индивидуальные функции по ТЗ.",
+                },
+                {
+                  q: "Как проходит публикация в App Store, Google Play и RuStore?",
+                  a: "Вы регистрируете аккаунты разработчика на вашу компанию, чтобы владеть приложениями напрямую. Наша команда готовит иконки, скриншоты, политику конфиденциальности, сборки и ведет модерацию до релиза.",
+                },
+                {
+                  q: "Как система контролирует наличные и комиссии мастеров?",
+                  a: "При оплате наличными мастер подтверждает получение суммы, а клиент подтверждает передачу в своем приложении. Комиссия компании автоматически фиксируется в кошельке мастера, а при расхождениях открывается спор у администратора.",
+                },
+                {
+                  q: "Кому принадлежат серверы и клиентская база?",
+                  a: "100% данных и серверная инфраструктура принадлежат вашей компании. Мы разворачиваем проект на вашем VPS/облаке в РФ с соблюдением 152-ФЗ и настраиваем ежедневное резервное копирование.",
+                },
+                {
+                  q: "Что входит в техническую поддержку после запуска?",
+                  a: "Круглосуточный мониторинг серверов, оперативные исправления, обновление под новые версии iOS/Android и требования сторов, а также прямая линия с инженерами по любым техническим вопросам.",
+                },
+              ],
+            },
+            contact: {
+              eyebrow: "Свяжитесь с нами для живого демо",
+              title: "Готовы увидеть Klinciti в действии?",
+              subtitle:
+                "Напишите на почту или позвоните напрямую — мы проведём персональное 20-минутное живое демо всех 3 приложений и подготовим расчёт под вашу клининговую компанию.",
+              emailLabel: "Напишите на почту для демо",
+              emailAction: "Написать письмо",
+              emailHref:
+                "mailto:klinciti@yandex.ru?subject=%D0%97%D0%B0%D0%BF%D1%80%D0%BE%D1%81%20%D0%B4%D0%B5%D0%BC%D0%BE%20Klinciti",
+              phoneLabel: "Позвоните нам напрямую",
+              phoneAction: "Позвонить",
+              copy: "Скопировать",
+              copied: "Скопировано!",
+              demoHighlights: [
+                "Живой показ всех 3 приложений",
+                "Расчёт брендирования и сроков",
+                "Ответ на технические вопросы и хостинг",
+              ],
+              slaBadge: "Отвечаем за 30 минут • Пн–Вс, 09:00–21:00 МСК",
+            },
+            footer: {
+              desc: "Готовая White-Label IT-платформа для клининговых компаний: 3 нативных приложения, чат, FCM-уведомления, карты и контроль наличных, запуск под ключ.",
+              col1: "Платформа",
+              col2: "Контакты",
+              copy: "© 2026 Klinciti. Все права защищены.",
+              tech: "iOS · Android · RuStore · AppGallery · 152-ФЗ",
+            },
+          },
+
+          en: {
+            pageTitle:
+              "Klinciti — Turnkey White-Label IT Platform for Cleaning Companies",
+            nav: {
+              tagline: "Cleaning Business OS",
+              ecosystem: "3 Apps",
+              workflow: "Workflow",
+              features: "Features",
+              provide: "Turnkey",
+              faq: "FAQ",
+              cta: "Request Demo",
+            },
+            hero: {
+              badge:
+                "#1 Platform for Cleaning Companies • Branded Launch in 14 Days",
+              titleLead: "Your Cleaning Business on Autopilot:",
+              rotatingPhrases: [
+                "2× More Orders Without Chaos",
+                "0% Cash & Tip Leakage",
+                "Real-Time Cleaner Control",
+                "Your Branded Apps in App Store & RuStore",
+              ],
+              subtitle:
+                "Klinciti unites the Customer App, Worker App, and Admin Command Center into one seamless ecosystem — from 60-second booking and real-time chat to linked cards, verified cash, and dual reviews.",
+              primaryCta: "Request Demo",
+              secondaryCta: "Explore the 3 Apps",
+              kpiChips: [
+                "3 Native Apps • iOS & Android",
+                "Chat + FCM Push • < 1 sec",
+                "Cards & Cash • Full Ledger",
+              ],
+              simHeaderTitle: "Order #KL-4829",
+              simHeaderSub: "Deep 3-Room Clean · 18 Tverskaya St · Today 14:00",
+              simPrice: "7 800 ₽",
+              simSyncLabel: "Real-Time Sync Across All 3 Apps",
+              simSteps: [
+                {
+                  short: "1. Order",
+                  badge: "1. New Booking",
+                  payout: "Card Hold · 7 800 ₽",
+                  progress: 25,
+                  pushTitle: "FCM Push → Cleaners & Admin",
+                  pushActor: "Customer · 13:12",
+                  pushBody:
+                    "3-room deep clean booked with 4 room photos. Linked card •••• 4242 authorized for instant checkout.",
+                  metrics: [
+                    { label: "Booking Time", val: "48 sec" },
+                    { label: "Room Photos", val: "4 Photos" },
+                    { label: "Payment", val: "Card •••• 4242" },
+                  ],
+                },
+                {
+                  short: "2. Clean",
+                  badge: "2. Cleaner On-Site",
+                  payout: "In Progress · 7 800 ₽",
+                  progress: 50,
+                  pushTitle: "Live Chat + FCM → Customer",
+                  pushActor: "Worker · 15:40",
+                  pushBody:
+                    "Elena M. (4.9★) accepted in 18s, checked in on-site, and uploaded 6 AFTER completion photos.",
+                  metrics: [
+                    { label: "Accept SLA", val: "18 sec" },
+                    { label: "AFTER Photos", val: "6 Verified" },
+                    { label: "In-App Chat", val: "Active ✓" },
+                  ],
+                },
+                {
+                  short: "3. Payment",
+                  badge: "3. Payment Settled",
+                  payout: "Fee +1 560 ₽",
+                  progress: 75,
+                  pushTitle: "Auto-Settlement → Wallet & Ledger",
+                  pushActor: "Billing · 16:15",
+                  pushBody:
+                    "7 800 ₽ captured (or 2-way cash verified). Cleaner payout: 6 240 ₽ · Company commission: 1 560 ₽.",
+                  metrics: [
+                    { label: "Total Paid", val: "7 800 ₽" },
+                    { label: "Worker Share", val: "6 240 ₽" },
+                    { label: "Company Fee", val: "1 560 ₽" },
+                  ],
+                },
+                {
+                  short: "4. Review",
+                  badge: "4. Review & Audit",
+                  payout: "Closed ✓",
+                  progress: 100,
+                  pushTitle: "Dual Review → Admin Command",
+                  pushActor: "Audit · 16:22",
+                  pushBody:
+                    "Mutual 5.0★ review published. Immutable audit log saved with device model, OS version, and IP.",
+                  metrics: [
+                    { label: "Dual Rating", val: "5.0 ★ / 5.0 ★" },
+                    { label: "Audit Trail", val: "Logged ✓" },
+                    { label: "Disputes", val: "0 Open" },
+                  ],
+                },
+              ],
+            },
+            benefits: [
+              {
+                title: "3 Apps in One Ecosystem",
+                desc: "Customer, Worker, and Admin apps synchronized in real time.",
+              },
+              {
+                title: "0% Client Leakage",
+                desc: "Built-in chat hides personal phone numbers to prevent off-platform deals.",
+              },
+              {
+                title: "100% Payment Transparency",
+                desc: "Linked cards, instant pay, plus dual-confirmed cash & commission tracking.",
+              },
+              {
+                title: "Turnkey Launch",
+                desc: "Custom branding, server setup, app store publishing, and 24/7 support.",
+              },
+            ],
+            ecosystem: {
+              eyebrow: "Platform Architecture",
+              title: "Three Apps — One Seamless Engine",
+              subtitle:
+                "Purpose-built mobile interfaces for customers, cleaners, and managers with instant real-time sync.",
+              tabs: [
+                {
+                  id: "customer",
+                  label: "Customer App",
+                  badge: "Customer App · iOS & Android",
+                  title: "60-Second Booking & Effortless Client Experience",
+                  desc: "A frictionless mobile experience that drives repeat bookings without dispatcher bottlenecks.",
+                  points: [
+                    {
+                      title: "60-Second Booking with Photos",
+                      text: "Pick cleaning services, address, time slot, and attach room photos.",
+                    },
+                    {
+                      title: "Transparent Pricing & Checkout",
+                      text: "Pay with linked cards or choose verified cash right inside the app.",
+                    },
+                    {
+                      title: "Live Chat & FCM Status Alerts",
+                      text: "Real-time notifications from cleaner assignment to job completion.",
+                    },
+                    {
+                      title: "Photo Proof & Order Rating",
+                      text: "Review AFTER-work photos, receipts, and rate every cleaning.",
+                    },
+                  ],
+                },
+                {
+                  id: "worker",
+                  label: "Worker App",
+                  badge: "Worker App · iOS & Android",
+                  title: "Instant Job Offers, Photo Proof & Clear Wallet",
+                  desc: "Equip your cleaning staff with a fast workflow that speeds up dispatch and eliminates payout confusion.",
+                  points: [
+                    {
+                      title: "Live Job Feed & Urgent Push",
+                      text: "Accept nearby orders and SLA broadcasts with a single tap.",
+                    },
+                    {
+                      title: "Mandatory AFTER Photo Reports",
+                      text: "Upload timestamped completion photos to protect against disputes.",
+                    },
+                    {
+                      title: "Wallet & Cash Commission Ledger",
+                      text: "Clear tracking of card payouts, cash collected, and company fees.",
+                    },
+                    {
+                      title: "Ratings & Review Replies",
+                      text: "Build reputation, chat securely, and respond to customer feedback.",
+                    },
+                  ],
+                },
+                {
+                  id: "admin",
+                  label: "Admin App",
+                  badge: "Admin App · Command Center",
+                  title: "Total Business Control From Your Smartphone",
+                  desc: "Manage dispatch, finances, cleaner approvals, and security from a dedicated mobile Admin app.",
+                  points: [
+                    {
+                      title: "Manual Dispatch & Push Blasts",
+                      text: "Assign cleaners directly or send targeted FCM broadcasts in seconds.",
+                    },
+                    {
+                      title: "Financial Analytics & Disputes",
+                      text: "Monitor revenue, refunds, cash commissions, and resolve disputes.",
+                    },
+                    {
+                      title: "Cleaner Moderation & Status",
+                      text: "Verify onboarding profiles, documents, and active/blocked access.",
+                    },
+                    {
+                      title: "Device & Audit Log Inspector",
+                      text: "Inspect full order history, user phone model, OS version, and login IPs.",
+                    },
+                  ],
+                },
+              ],
+            },
+            workflow: {
+              eyebrow: "End-to-End Automation",
+              title: "Effortless Management From Booking to Payout",
+              subtitle:
+                "Replace spreadsheets, missed calls, and manual cash reconciliation with an automated 4-step pipeline.",
+              steps: [
+                {
+                  num: "01",
+                  title: "Customer Books",
+                  desc: "Selects services, address, schedule, and uploads room photos in under a minute.",
+                },
+                {
+                  num: "02",
+                  title: "Worker Assigned",
+                  desc: "Dispatcher or auto-broadcast assigns a cleaner via instant high-priority FCM Push.",
+                },
+                {
+                  num: "03",
+                  title: "Execution & Payment",
+                  desc: "In-app chat, AFTER photo proof, auto-card capture, or 2-way cash confirmation.",
+                },
+                {
+                  num: "04",
+                  title: "Reviews & Growth",
+                  desc: "Dual-side ratings, financial analytics, and higher repeat booking rates.",
+                },
+              ],
+            },
+            features: {
+              eyebrow: "Signature Capabilities",
+              title: "Engineered for Real-Time Communication, Trust & Revenue",
+              subtitle:
+                "Every mission-critical feature a modern cleaning company needs is built directly into the core platform.",
+              cards: [
+                {
+                  title: "Real-Time Chat Support",
+                  tag: "WebSockets · Read Receipts · Privacy",
+                  desc: "Instant messaging and photo sharing between customers, cleaners, and support. Masked phone numbers prevent off-platform client leakage.",
+                },
+                {
+                  title: "FCM Push & In-App Notifications",
+                  tag: "iOS & Android · Priority Channels · Deep-Links",
+                  desc: "Guaranteed delivery of urgent and general alerts (new jobs, arrival, payments, chat) in foreground and background with zero duplicates.",
+                },
+                {
+                  title: "Linked Cards & Verified Cash",
+                  tag: "Online Checkout · 2-Way Cash · Auto Commission",
+                  desc: "Accept saved-card online payments alongside structured cash collection with mutual confirmation and automatic company commission tracking.",
+                },
+                {
+                  title: "Dual-Side Review System",
+                  tag: "Mutual Ratings · Official Replies · Appeals",
+                  desc: "Customers rate cleanings, workers and admins can post official replies, and built-in appeal moderation keeps ratings fair.",
+                },
+              ],
+            },
+            provide: {
+              eyebrow: "Turnkey Partnership",
+              title: "What We Provide End-to-End",
+              subtitle:
+                "Zero internal engineering team required. We handle customization, cloud hosting, store publishing, and full-time support.",
+              items: [
+                {
+                  title: "Full White-Label Customization",
+                  desc: "Your logo, colors, brand name, service categories, pricing logic, commission rules, and custom workflows tailored to your spec.",
+                },
+                {
+                  title: "Dedicated 24/7 Support",
+                  desc: "Full-time technical assistance, uptime monitoring, rapid troubleshooting, and ongoing OS compatibility updates.",
+                },
+                {
+                  title: "Complete Hosting & Server Setup",
+                  desc: "Full deployment on your VPS/cloud: Node.js/Fastify, PostgreSQL, Redis, S3/MinIO, Nginx, SSL, and automated daily backups.",
+                },
+                {
+                  title: "Multi-Store App Publishing",
+                  desc: "Store listings, screenshots, compliance, signed builds, and review management for Apple App Store, Google Play, RuStore, and AppGallery.",
+                },
+                {
+                  title: "Payments, SMS & Integrations",
+                  desc: "Integration with local payment gateways, SMS OTP providers, maps, and social OAuth sign-in.",
+                },
+                {
+                  title: "Security, Audit & Team Training",
+                  desc: "Anti-fraud controls, device/login tracking, live dispatcher training, and operational handover guides.",
+                },
+              ],
+            },
+            faq: {
+              eyebrow: "FAQ",
+              title: "Answers for Cleaning Business Owners",
+              subtitle:
+                "Clear details on launch timelines, data ownership, payments, and ongoing support.",
+              items: [
+                {
+                  q: "How fast can we launch under our own brand?",
+                  a: "Because all 3 apps and the Fastify/PostgreSQL backend are production-ready, white-label branding, server setup, payment integration, and store submission typically take 2–3 weeks.",
+                },
+                {
+                  q: "How much can we customize the apps?",
+                  a: "We customize your logo, color scheme, app name, cleaning categories, pricing calculators, commission percentages, and any bespoke business logic you require.",
+                },
+                {
+                  q: "How does publishing to App Store, Google Play, and RuStore work?",
+                  a: "You register developer accounts under your company so you own the apps directly. Our team prepares all assets, builds, and manages store approval end-to-end.",
+                },
+                {
+                  q: "How are cash payments and worker commissions controlled?",
+                  a: "For cash orders, the cleaner confirms receipt and the customer confirms payment in-app. Company commission is automatically logged in the worker wallet, with admin dispute resolution if needed.",
+                },
+                {
+                  q: "Who owns the hosting and customer database?",
+                  a: "Your company retains 100% ownership of the servers and database. We deploy on your chosen VPS/cloud with SSL and automated daily backups.",
+                },
+                {
+                  q: "What does ongoing technical support include?",
+                  a: "24/7 infrastructure monitoring, bug fixes, annual iOS/Android SDK updates, security patches, and direct access to engineers for any technical queries.",
+                },
+              ],
+            },
+            contact: {
+              eyebrow: "Contact Us for a Live Demo",
+              title: "Ready to See Klinciti in Action?",
+              subtitle:
+                "Write to our email or call us directly to schedule a personalized 20-minute live demo of all 3 apps and get a custom launch estimate for your cleaning company.",
+              emailLabel: "Email us for a live demo",
+              emailAction: "Send Email",
+              emailHref:
+                "mailto:klinciti@yandex.ru?subject=Klinciti%20Live%20Demo%20Request",
+              phoneLabel: "Call us directly",
+              phoneAction: "Call Now",
+              copy: "Copy",
+              copied: "Copied!",
+              demoHighlights: [
+                "Live walkthrough of all 3 apps",
+                "White-label branding & timeline quote",
+                "Hosting, store publishing & tech Q&A",
+              ],
+              slaBadge: "We reply within 30 mins • Mon–Sun, 09:00–21:00 MSK",
+            },
+            footer: {
+              desc: "Turnkey white-label operating system for cleaning companies: 3 native apps, real-time chat, FCM push, linked cards & verified cash, and full-time support.",
+              col1: "Platform",
+              col2: "Contact",
+              copy: "© 2026 Klinciti. All rights reserved.",
+              tech: "iOS · Android · RuStore · AppGallery · Cloud Turnkey",
+            },
+          },
+        };
+
+        // Inline SVG Icons Library (zero external icon dependencies)
+        const ICONS = {
+          layers:
+            '<svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></svg>',
+          lock: '<svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="11" x="3" y="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>',
+          card: '<svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="14" x="2" y="5" rx="2"/><line x1="2" x2="22" y1="10" y2="10"/></svg>',
+          rocket:
+            '<svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z"/><path d="m12 15-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2z"/></svg>',
+          phone:
+            '<svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="14" height="20" x="5" y="2" rx="2" ry="2"/><path d="M12 18h.01"/></svg>',
+          bell: '<svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></svg>',
+          camera:
+            '<svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3l-2.5-3z"/><circle cx="12" cy="13" r="3"/></svg>',
+          star: '<svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>',
+          starFill:
+            '<svg class="w-5 h-5 fill-amber-500 text-amber-500" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>',
+          chat: '<svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>',
+          palette:
+            '<svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="13.5" cy="6.5" r=".5" fill="currentColor"/><circle cx="17.5" cy="10.5" r=".5" fill="currentColor"/><circle cx="8.5" cy="7.5" r=".5" fill="currentColor"/><circle cx="6.5" cy="12.5" r=".5" fill="currentColor"/><path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10c.926 0 1.648-.746 1.648-1.688 0-.437-.18-.835-.437-1.125-.29-.289-.438-.652-.438-1.125a1.64 1.64 0 0 1 1.668-1.668h1.996c3.051 0 5.555-2.503 5.555-5.554C21.965 6.012 17.461 2 12 2z"/></svg>',
+          headphones:
+            '<svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 14h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-7a9 9 0 0 1 18 0v7a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3"/></svg>',
+          server:
+            '<svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="8" x="2" y="2" rx="2" ry="2"/><rect width="20" height="8" x="2" y="14" rx="2" ry="2"/><line x1="6" x2="6.01" y1="6" y2="6"/><line x1="6" x2="6.01" y1="18" y2="18"/></svg>',
+          store:
+            '<svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>',
+          wallet:
+            '<svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12V7H5a2 2 0 0 1 0-4h14v4"/><path d="M3 5v14a2 2 0 0 0 2 2h16v-5"/><path d="M18 12a2 2 0 0 0 0 4h4v-4Z"/></svg>',
+          shield:
+            '<svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10"/><path d="m9 12 2 2 4-4"/></svg>',
+          checkCircle:
+            '<svg class="w-4 h-4 text-emerald-500 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg>',
+          checkCircleBright:
+            '<svg class="w-4 h-4 text-emerald-400 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg>',
+          zap: '<svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>',
+        };
+
+        // ====================================================================
+        // 2. APPLICATION STATE
+        // ====================================================================
+        let lang = "ru";
+        let isScrolled = false;
+        let phraseIdx = 0;
+        let simStep = 0;
+        let simPaused = false;
+        let activeAppTab = "customer";
+        let openFaq = 0;
+
+        // DOM References
+        const siteHeader = document.getElementById("siteHeader");
+        const brandTitle = document.getElementById("brandTitle");
+        const brandBadge = document.getElementById("brandBadge");
+        const brandTagline = document.getElementById("brandTagline");
+        const desktopNav = document.getElementById("desktopNav");
+        const langSwitcherWrap = document.getElementById("langSwitcherWrap");
+        const langRuBtn = document.getElementById("langRuBtn");
+        const langEnBtn = document.getElementById("langEnBtn");
+        const mobileMenuBtn = document.getElementById("mobileMenuBtn");
+        const mobileMenu = document.getElementById("mobileMenu");
+        const menuIconOpen = document.getElementById("menuIconOpen");
+        const menuIconClose = document.getElementById("menuIconClose");
+        const scrollProgressTrack = document.getElementById(
+          "scrollProgressTrack",
+        );
+        const scrollProgressBar = document.getElementById("scrollProgressBar");
+        const rotatingPhraseEl = document.getElementById("rotatingPhrase");
+
+        // ====================================================================
+        // 3. HEADER SCROLL STATE + PROGRESS BAR
+        // ====================================================================
+        function updateHeaderAppearance() {
+          const scrollY = window.scrollY || window.pageYOffset || 0;
+          const nextScrolled = scrollY > 40;
+
+          // Update scroll progress bar smoothly
+          const docHeight =
+            document.documentElement.scrollHeight - window.innerHeight;
+          const progress =
+            docHeight > 0 ? Math.min(1, Math.max(0, scrollY / docHeight)) : 0;
+          if (scrollProgressBar) {
+            scrollProgressBar.style.transform = `scaleX(${progress})`;
+          }
+
+          if (nextScrolled === isScrolled && siteHeader.dataset.init === "1")
+            return;
+          isScrolled = nextScrolled;
+          siteHeader.dataset.init = "1";
+
+          if (isScrolled) {
+            siteHeader.className =
+              "fixed top-0 left-0 right-0 z-50 transition-all duration-300 bg-white/95 backdrop-blur-xl border-b border-slate-200 shadow-lg";
+            brandTitle.className =
+              "font-display font-extrabold text-xl tracking-tight leading-none transition-colors duration-300 text-[#0F172A]";
+            brandBadge.className =
+              "px-1.5 py-0.5 rounded-md text-[10px] font-extrabold uppercase tracking-wider transition-colors duration-300 bg-emerald-50 text-emerald-700 border border-emerald-200";
+            brandTagline.className =
+              "text-[10px] font-semibold uppercase tracking-[0.14em] mt-0.5 transition-colors duration-300 text-slate-500";
+            desktopNav.className =
+              "hidden lg:flex items-center gap-7 text-sm font-semibold transition-colors duration-300 text-[#334155]";
+            desktopNav.querySelectorAll(".nav-link").forEach((a) => {
+              a.classList.remove("hover:text-emerald-300");
+              a.classList.add("hover:text-emerald-600");
+            });
+            langSwitcherWrap.className =
+              "inline-flex items-center p-0.5 rounded-xl border text-xs font-bold transition-colors duration-300 bg-slate-100 border-slate-200 text-slate-600";
+            mobileMenuBtn.className =
+              "lg:hidden p-2 rounded-xl border transition-colors border-slate-200 text-slate-900 hover:bg-slate-100";
+            scrollProgressTrack.classList.remove("hidden");
+          } else {
+            siteHeader.className =
+              "fixed top-0 left-0 right-0 z-50 transition-all duration-300 bg-transparent border-b border-transparent";
+            brandTitle.className =
+              "font-display font-extrabold text-xl tracking-tight leading-none transition-colors duration-300 text-white";
+            brandBadge.className =
+              "px-1.5 py-0.5 rounded-md text-[10px] font-extrabold uppercase tracking-wider transition-colors duration-300 bg-emerald-400/20 text-emerald-300 border border-emerald-400/30";
+            brandTagline.className =
+              "text-[10px] font-semibold uppercase tracking-[0.14em] mt-0.5 transition-colors duration-300 text-slate-300";
+            desktopNav.className =
+              "hidden lg:flex items-center gap-7 text-sm font-semibold transition-colors duration-300 text-[#F8FAFC]";
+            desktopNav.querySelectorAll(".nav-link").forEach((a) => {
+              a.classList.remove("hover:text-emerald-600");
+              a.classList.add("hover:text-emerald-300");
+            });
+            langSwitcherWrap.className =
+              "inline-flex items-center p-0.5 rounded-xl border text-xs font-bold transition-colors duration-300 bg-white/15 border-white/25 text-white backdrop-blur-md";
+            mobileMenuBtn.className =
+              "lg:hidden p-2 rounded-xl border transition-colors border-white/25 bg-white/10 text-white hover:bg-white/20";
+            scrollProgressTrack.classList.add("hidden");
+          }
+          updateLangButtons();
+        }
+
+        function updateLangButtons() {
+          const activeClass = isScrolled
+            ? "px-2.5 py-1 rounded-lg transition-all bg-slate-900 text-white shadow-sm"
+            : "px-2.5 py-1 rounded-lg transition-all bg-white text-slate-950 shadow-sm";
+          const idleClass = isScrolled
+            ? "px-2.5 py-1 rounded-lg transition-all text-slate-600 hover:text-slate-900"
+            : "px-2.5 py-1 rounded-lg transition-all text-white/85 hover:text-white";
+
+          langRuBtn.className = lang === "ru" ? activeClass : idleClass;
+          langEnBtn.className = lang === "en" ? activeClass : idleClass;
+        }
+
+        window.addEventListener(
+          "scroll",
+          () => {
+            window.requestAnimationFrame(updateHeaderAppearance);
+          },
+          { passive: true },
+        );
+
+        // Mobile drawer toggle
+        mobileMenuBtn.addEventListener("click", () => {
+          const isOpen = !mobileMenu.classList.contains("hidden");
+          mobileMenu.classList.toggle("hidden", isOpen);
+          menuIconOpen.classList.toggle("hidden", !isOpen);
+          menuIconClose.classList.toggle("hidden", isOpen);
+        });
+        document.querySelectorAll(".mobile-nav-link").forEach((link) => {
+          link.addEventListener("click", () => {
+            mobileMenu.classList.add("hidden");
+            menuIconOpen.classList.remove("hidden");
+            menuIconClose.classList.add("hidden");
+          });
+        });
+
+        // ====================================================================
+        // 4. RENDERERS FOR ALL INTERACTIVE SECTIONS
+        // ====================================================================
+        function getNested(obj, path) {
+          return path
+            .split(".")
+            .reduce((acc, part) => (acc ? acc[part] : undefined), obj);
+        }
+
+        function renderHeroKpiChips() {
+          const t = CONTENT[lang];
+          const wrap = document.getElementById("heroKpiChips");
+          wrap.innerHTML = t.hero.kpiChips
+            .map(
+              (chip) => `
+            <div class="inline-flex items-center gap-2 px-3 py-2 rounded-xl bg-white/10 border border-white/15 backdrop-blur-md text-xs font-semibold text-slate-100">
+              ${ICONS.checkCircleBright}
+              <span>${chip}</span>
+            </div>
+          `,
+            )
+            .join("");
+        }
+
+        function renderSim() {
+          const t = CONTENT[lang];
+          const step = t.hero.simSteps[simStep];
+
+          document.getElementById("simHeaderTitle").textContent =
+            t.hero.simHeaderTitle;
+          document.getElementById("simHeaderSub").textContent =
+            t.hero.simHeaderSub;
+          document.getElementById("simPrice").textContent = t.hero.simPrice;
+          document.getElementById("simStatusBadge").textContent = step.badge;
+          document.getElementById("simPayout").textContent = step.payout;
+          document.getElementById("simSyncLabel").textContent =
+            t.hero.simSyncLabel;
+          document.getElementById("simProgressText").textContent =
+            `${step.progress}%`;
+          document.getElementById("simProgressBar").style.width =
+            `${step.progress}%`;
+
+          // Render 4 step pills
+          const pillsWrap = document.getElementById("simPills");
+          pillsWrap.innerHTML = t.hero.simSteps
+            .map((s, idx) => {
+              const active = idx === simStep;
+              return `
+              <button
+                type="button"
+                data-sim-idx="${idx}"
+                class="sim-pill-btn py-2 px-1.5 rounded-xl text-xs font-bold transition-all ${
+                  active
+                    ? "bg-emerald-400 text-slate-950 shadow-sm"
+                    : "text-slate-300 hover:text-white"
+                }"
+              >
+                <span class="truncate block">${s.short}</span>
+              </button>
+            `;
+            })
+            .join("");
+
+          pillsWrap.querySelectorAll(".sim-pill-btn").forEach((btn) => {
+            btn.addEventListener("click", () => {
+              simPaused = true;
+              simStep = Number(btn.dataset.simIdx) || 0;
+              renderSim();
+            });
+          });
+
+          // Render animated live step panel
+          document.getElementById("simLivePanel").innerHTML = `
+          <div class="panel-animate space-y-3">
+            <div class="p-3.5 rounded-2xl bg-white/5 border border-white/15 space-y-1.5">
+              <div class="flex items-center justify-between gap-2 text-[11px]">
+                <span class="font-bold text-emerald-300">${step.pushTitle}</span>
+                <span class="text-slate-300">${step.pushActor}</span>
+              </div>
+              <p class="text-xs text-slate-100 leading-relaxed">${step.pushBody}</p>
+            </div>
+            <div class="grid grid-cols-3 gap-2.5">
+              ${step.metrics
+                .map(
+                  (m) => `
+                <div class="p-2.5 rounded-xl bg-slate-950/75 border border-white/10">
+                  <div class="text-[10px] text-slate-300">${m.label}</div>
+                  <div class="text-xs font-extrabold text-white mt-0.5">${m.val}</div>
+                </div>
+              `,
+                )
+                .join("")}
+            </div>
+          </div>
+        `;
+        }
+
+        function renderBenefits() {
+          const t = CONTENT[lang];
+          const icons = [ICONS.layers, ICONS.lock, ICONS.card, ICONS.rocket];
+          document.getElementById("benefitsGrid").innerHTML = t.benefits
+            .map(
+              (b, idx) => `
+            <div class="card-lift bg-white rounded-2xl border border-slate-200/90 p-5 shadow-sm">
+              <div class="w-10 h-10 rounded-xl bg-emerald-50 text-emerald-600 flex items-center justify-center mb-3.5">
+                ${icons[idx]}
+              </div>
+              <h3 class="font-display font-bold text-sm sm:text-base text-slate-950">${b.title}</h3>
+              <p class="mt-1.5 text-xs sm:text-sm text-slate-600 leading-relaxed">${b.desc}</p>
+            </div>
+          `,
+            )
+            .join("");
+        }
+
+        function buildEcosystemMockup(appId) {
+          const isRu = lang === "ru";
+          if (appId === "customer") {
+            return `
+            <div class="panel-animate flex flex-col flex-1 bg-slate-50 text-slate-900">
+              <div class="bg-white px-4 py-3 border-b border-slate-200 flex items-center justify-between">
+                <div>
+                  <div class="text-[11px] font-bold text-slate-900">${isRu ? "Мой заказ уборки" : "My Cleaning Order"}</div>
+                  <div class="text-[10px] text-slate-500">#KL-4829 · ${isRu ? "Сегодня 14:00" : "Today 14:00"}</div>
+                </div>
+                <span class="px-2 py-0.5 rounded-full bg-emerald-50 text-emerald-700 text-[10px] font-bold">${isRu ? "В работе" : "In Progress"}</span>
+              </div>
+              <div class="p-3.5 space-y-3 flex-1">
+                <div class="bg-white rounded-xl p-3 border border-slate-200 space-y-2.5 shadow-sm">
+                  <div class="flex items-center gap-2.5">
+                    <div class="w-8 h-8 rounded-full bg-emerald-100 text-emerald-700 flex items-center justify-center font-bold text-xs">ЕМ</div>
+                    <div class="flex-1 min-w-0">
+                      <div class="text-xs font-bold text-slate-900">${isRu ? "Елена М." : "Elena M."}</div>
+                      <div class="text-[10px] text-slate-500">4.9 ★ · ${isRu ? "142 уборки" : "142 cleans"}</div>
+                    </div>
+                    <span class="px-2.5 py-1 rounded-lg bg-slate-900 text-white text-[10px] font-semibold">${isRu ? "Чат" : "Chat"}</span>
+                  </div>
+                  <div class="w-full bg-slate-100 rounded-full h-1.5 overflow-hidden">
+                    <div class="bg-emerald-500 h-1.5 rounded-full w-3/4"></div>
+                  </div>
+                  <div class="flex justify-between text-[10px] text-slate-500">
+                    <span>${isRu ? "Создан" : "Booked"}</span>
+                    <span>${isRu ? "В пути" : "Arrived"}</span>
+                    <span class="font-bold text-emerald-600">${isRu ? "Уборка" : "Cleaning"}</span>
+                    <span>${isRu ? "Готово" : "Done"}</span>
+                  </div>
+                </div>
+                <div class="bg-white rounded-xl p-3 border border-slate-200 space-y-1.5">
+                  <div class="flex justify-between text-xs font-bold text-slate-900">
+                    <span>${isRu ? "Оплата" : "Checkout"}</span>
+                    <span>7 800 ₽</span>
+                  </div>
+                  <div class="flex items-center justify-between p-2 rounded-lg bg-slate-50 border border-slate-200 text-[11px]">
+                    <span class="font-medium text-slate-700">${isRu ? "Мир •••• 4242" : "Card •••• 4242"}</span>
+                    <span class="text-emerald-600 font-bold">${isRu ? "Привязана ✓" : "Linked ✓"}</span>
+                  </div>
+                </div>
+                <div class="bg-emerald-50/80 rounded-xl p-3 border border-emerald-200 text-[11px] text-slate-700">
+                  <span class="font-bold text-emerald-700">${isRu ? "Фотоотчет готов: " : "Photo Proof Ready: "}</span>
+                  ${isRu ? "Елена загрузила 6 фото ПОСЛЕ. Оцените качество уборки." : "Elena uploaded 6 AFTER photos. Tap to review & rate."}
+                </div>
+              </div>
+            </div>
+          `;
+          }
+
+          if (appId === "worker") {
+            return `
+            <div class="panel-animate flex flex-col flex-1 bg-slate-50 text-slate-900">
+              <div class="bg-slate-950 text-white px-4 py-3 flex items-center justify-between">
+                <div>
+                  <div class="text-[11px] font-bold">${isRu ? "Klinciti Мастер" : "Klinciti Worker"}</div>
+                  <div class="text-[10px] text-emerald-400">${isRu ? "На смене · Свободен" : "On Shift · Available"}</div>
+                </div>
+                <span class="px-2 py-0.5 rounded-full bg-emerald-500/20 text-emerald-300 text-[10px] font-bold">34 200 ₽</span>
+              </div>
+              <div class="p-3.5 space-y-3 flex-1">
+                <div class="bg-white rounded-xl p-3 border border-emerald-200 space-y-2 shadow-sm">
+                  <div class="flex items-center justify-between">
+                    <span class="px-2 py-0.5 rounded-md bg-emerald-50 text-emerald-700 text-[10px] font-bold">${isRu ? "АКТИВНЫЙ ЗАКАЗ" : "ACTIVE JOB"}</span>
+                    <span class="text-xs font-extrabold text-slate-900">7 800 ₽</span>
+                  </div>
+                  <div class="text-xs font-bold text-slate-900">${isRu ? "Генеральная уборка · 3-к" : "Deep Clean · 3 Rooms"}</div>
+                  <div class="text-[10px] text-slate-500">${isRu ? "ул. Тверская, 18, кв. 42 · 14:00" : "18 Tverskaya St · 14:00"}</div>
+                  <div class="grid grid-cols-2 gap-2 pt-1">
+                    <div class="py-1.5 rounded-lg bg-slate-50 border border-slate-200 text-center text-[10px] font-bold text-slate-800">${isRu ? "Фото ПОСЛЕ (6)" : "Photos (6/6)"}</div>
+                    <div class="py-1.5 rounded-lg bg-emerald-600 text-center text-[10px] font-bold text-white">${isRu ? "Завершить" : "Complete"}</div>
+                  </div>
+                </div>
+                <div class="bg-white rounded-xl p-3 border border-slate-200 space-y-1.5 text-[11px]">
+                  <div class="font-bold text-slate-900">${isRu ? "Кошелек и комиссии" : "Wallet & Commissions"}</div>
+                  <div class="flex justify-between"><span class="text-slate-500">${isRu ? "Безнал (неделя)" : "Card Payouts"}</span><span class="font-bold text-emerald-600">+28 400 ₽</span></div>
+                  <div class="flex justify-between"><span class="text-slate-500">${isRu ? "Комиссия с наличных" : "Cash Commission"}</span><span class="font-bold text-slate-900">-1 150 ₽</span></div>
+                </div>
+                <div class="bg-white rounded-xl p-2.5 border border-slate-200 flex items-center justify-between text-[11px]">
+                  <span class="font-semibold text-slate-900">${isRu ? "Рейтинг: 4.9 ★" : "Rating: 4.9 ★"}</span>
+                  <span class="text-blue-600 font-semibold">${isRu ? "Ответить на отзыв →" : "Reply to review →"}</span>
+                </div>
+              </div>
+            </div>
+          `;
+          }
+
+          return `
+          <div class="panel-animate flex flex-col flex-1 bg-slate-50 text-slate-900">
+            <div class="bg-slate-950 text-white px-4 py-3 flex items-center justify-between">
+              <div>
+                <div class="text-[11px] font-bold">${isRu ? "Klinciti Админ" : "Klinciti Admin"}</div>
+                <div class="text-[10px] text-slate-400">${isRu ? "Операции · Онлайн" : "Live Operations"}</div>
+              </div>
+              <span class="px-2 py-0.5 rounded-full bg-blue-600 text-white text-[10px] font-bold">${isRu ? "28 активных" : "28 Active"}</span>
+            </div>
+            <div class="p-3.5 space-y-3 flex-1">
+              <div class="grid grid-cols-2 gap-2.5">
+                <div class="bg-white rounded-xl p-2.5 border border-slate-200">
+                  <div class="text-[10px] text-slate-500">${isRu ? "Выручка сегодня" : "Today Revenue"}</div>
+                  <div class="text-sm font-extrabold text-slate-900 mt-0.5">184 500 ₽</div>
+                  <div class="text-[10px] text-emerald-600 font-semibold">${isRu ? "Карты + Наличные" : "Cards + Cash"}</div>
+                </div>
+                <div class="bg-white rounded-xl p-2.5 border border-slate-200">
+                  <div class="text-[10px] text-slate-500">${isRu ? "Модерация" : "Approvals"}</div>
+                  <div class="text-sm font-extrabold text-slate-900 mt-0.5">${isRu ? "3 анкеты" : "3 Pending"}</div>
+                  <div class="text-[10px] text-blue-600 font-semibold">${isRu ? "Проверить" : "Review Queue"}</div>
+                </div>
+              </div>
+              <div class="bg-white rounded-xl p-3 border border-slate-200 space-y-1.5">
+                <div class="flex items-center justify-between">
+                  <span class="text-[11px] font-bold text-slate-900">${isRu ? "Устройства и аудит" : "Device & Audit Log"}</span>
+                  <span class="text-[10px] text-emerald-600 font-bold">${isRu ? "Проверено" : "Verified"}</span>
+                </div>
+                <div class="p-2 rounded-lg bg-slate-50 border border-slate-200 text-[10px] space-y-0.5">
+                  <div class="font-bold text-slate-900">iPhone 16 Pro · iOS 18.2</div>
+                  <div class="text-slate-500">#KL-4829 · IP 185.42.19.104</div>
+                </div>
+              </div>
+              <div class="grid grid-cols-2 gap-2">
+                <div class="py-2 rounded-xl bg-blue-600 text-white text-center text-[10px] font-bold">${isRu ? "Push-рассылка" : "Push Blast"}</div>
+                <div class="py-2 rounded-xl bg-white border border-slate-200 text-slate-900 text-center text-[10px] font-bold">${isRu ? "Решить спор" : "Resolve Dispute"}</div>
+              </div>
+            </div>
+          </div>
+        `;
+        }
+
+        function renderEcosystem() {
+          const t = CONTENT[lang];
+          const tabsWrap = document.getElementById("ecoTabsWrap");
+          const currentTab =
+            t.ecosystem.tabs.find((item) => item.id === activeAppTab) ||
+            t.ecosystem.tabs[0];
+
+          tabsWrap.innerHTML = t.ecosystem.tabs
+            .map((tab) => {
+              const active = tab.id === activeAppTab;
+              return `
+              <button
+                type="button"
+                role="tab"
+                aria-selected="${active}"
+                data-eco-id="${tab.id}"
+                class="eco-tab-btn px-5 py-2.5 rounded-xl text-sm font-bold transition-all ${
+                  active
+                    ? "bg-slate-950 text-white shadow-sm"
+                    : "text-slate-600 hover:text-slate-950"
+                }"
+              >
+                ${tab.label}
+              </button>
+            `;
+            })
+            .join("");
+
+          tabsWrap.querySelectorAll(".eco-tab-btn").forEach((btn) => {
+            btn.addEventListener("click", () => {
+              activeAppTab = btn.dataset.ecoId;
+              renderEcosystem();
+            });
+          });
+
+          document.getElementById("ecoDetails").innerHTML = `
+          <div class="panel-animate space-y-5">
+            <span class="inline-block px-3 py-1 rounded-full bg-emerald-50 text-emerald-700 border border-emerald-200 text-xs font-bold">
+              ${currentTab.badge}
+            </span>
+            <h3 class="font-display font-extrabold text-2xl sm:text-3xl text-slate-950 tracking-tight">
+              ${currentTab.title}
+            </h3>
+            <p class="text-sm sm:text-base text-slate-600 leading-relaxed">
+              ${currentTab.desc}
+            </p>
+            <div class="grid sm:grid-cols-2 gap-3.5 pt-1">
+              ${currentTab.points
+                .map(
+                  (pt) => `
+                <div class="p-4 rounded-2xl bg-white border border-slate-200/90">
+                  <div class="flex items-center gap-2 text-xs font-bold text-slate-950">
+                    ${ICONS.checkCircle}
+                    <span>${pt.title}</span>
+                  </div>
+                  <p class="mt-1.5 text-xs text-slate-600 leading-relaxed">${pt.text}</p>
+                </div>
+              `,
+                )
+                .join("")}
+            </div>
+          </div>
+        `;
+
+          document.getElementById("ecoMockup").innerHTML =
+            buildEcosystemMockup(activeAppTab);
+        }
+
+        function renderWorkflow() {
+          const t = CONTENT[lang];
+          const icons = [ICONS.phone, ICONS.bell, ICONS.camera, ICONS.star];
+          document.getElementById("workflowGrid").innerHTML = t.workflow.steps
+            .map(
+              (step, idx) => `
+            <div class="card-lift relative bg-white rounded-2xl border border-slate-200/90 p-6 shadow-sm">
+              <div class="flex items-center justify-between mb-5">
+                <div class="w-12 h-12 rounded-2xl bg-slate-950 text-emerald-400 flex items-center justify-center shadow-sm">
+                  ${icons[idx]}
+                </div>
+                <span class="font-display font-extrabold text-3xl text-slate-200">${step.num}</span>
+              </div>
+              <h3 class="font-display font-bold text-lg text-slate-950">${step.title}</h3>
+              <p class="mt-2 text-sm text-slate-600 leading-relaxed">${step.desc}</p>
+            </div>
+          `,
+            )
+            .join("");
+        }
+
+        function renderFeatures() {
+          const t = CONTENT[lang];
+          const isRu = lang === "ru";
+          const c = t.features.cards;
+
+          document.getElementById("featuresGrid").innerHTML = `
+          <!-- Card 1: Real-Time Chat -->
+          <div class="card-lift rounded-3xl bg-white border border-slate-200/90 p-6 sm:p-8 shadow-sm flex flex-col justify-between">
+            <div>
+              <div class="flex items-center gap-3.5 mb-4">
+                <div class="w-11 h-11 rounded-xl bg-blue-50 text-blue-600 flex items-center justify-center shrink-0">${ICONS.chat}</div>
+                <div>
+                  <h3 class="font-display font-bold text-xl text-slate-950">${c[0].title}</h3>
+                  <p class="text-xs font-semibold text-blue-600">${c[0].tag}</p>
+                </div>
+              </div>
+              <p class="text-sm text-slate-600 leading-relaxed">${c[0].desc}</p>
+            </div>
+            <div class="mt-6 p-4 rounded-2xl bg-slate-50 border border-slate-200/80 space-y-2.5">
+              <div class="flex items-center justify-between text-[11px] pb-2 border-b border-slate-200">
+                <span class="font-bold text-slate-900">${isRu ? "Заказ #KL-4829 · Закрытый чат" : "Order #KL-4829 · Private Chat"}</span>
+                <span class="inline-flex items-center gap-1.5 text-emerald-600 font-semibold">
+                  <span class="w-1.5 h-1.5 rounded-full bg-emerald-500"></span>${isRu ? "Онлайн" : "Online"}
+                </span>
+              </div>
+              <div class="flex justify-start">
+                <div class="bg-white border border-slate-200 rounded-2xl rounded-tl-sm px-3 py-2 text-xs text-slate-700 max-w-[85%]">
+                  ${isRu ? "Я на месте! Загружаю фото кухни ДО начала уборки." : "I've arrived! Uploading kitchen photos now."}
+                </div>
+              </div>
+              <div class="flex justify-end">
+                <div class="bg-slate-950 text-white rounded-2xl rounded-tr-sm px-3 py-2 text-xs max-w-[85%]">
+                  ${isRu ? "Отлично, домофон 42К. Если что, поддержка тоже в чате." : "Great, gate code is 42K. Admin support is here too."}
+                  <span class="block text-right text-[10px] text-emerald-400 mt-0.5">✓✓ ${isRu ? "Прочитано" : "Read"}</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 2: FCM Push & In-App -->
+          <div class="card-lift rounded-3xl bg-white border border-slate-200/90 p-6 sm:p-8 shadow-sm flex flex-col justify-between">
+            <div>
+              <div class="flex items-center gap-3.5 mb-4">
+                <div class="w-11 h-11 rounded-xl bg-emerald-50 text-emerald-600 flex items-center justify-center shrink-0">${ICONS.bell}</div>
+                <div>
+                  <h3 class="font-display font-bold text-xl text-slate-950">${c[1].title}</h3>
+                  <p class="text-xs font-semibold text-emerald-600">${c[1].tag}</p>
+                </div>
+              </div>
+              <p class="text-sm text-slate-600 leading-relaxed">${c[1].desc}</p>
+            </div>
+            <div class="mt-6 space-y-2.5">
+              <div class="p-3.5 rounded-2xl bg-slate-950 text-white flex items-start gap-3">
+                <div class="w-8 h-8 rounded-lg bg-emerald-500 text-slate-950 flex items-center justify-center shrink-0">${ICONS.zap}</div>
+                <div class="flex-1 min-w-0">
+                  <div class="flex items-center justify-between gap-2">
+                    <span class="text-xs font-bold">${isRu ? "Срочный заказ · Генеральная уборка" : "Urgent Dispatch · New Cleaning"}</span>
+                    <span class="text-[10px] text-slate-400">${isRu ? "сейчас" : "now"}</span>
+                  </div>
+                  <p class="text-xs text-slate-300 mt-0.5 truncate">${isRu ? "Заказ #KL-4832 (8 400 ₽) · Нажмите, чтобы открыть" : "Order #KL-4832 (8 400 ₽) · Tap to open directly"}</p>
+                </div>
+              </div>
+              <div class="p-3 rounded-xl bg-slate-50 border border-slate-200 flex items-center justify-between gap-2 text-xs">
+                <span class="text-slate-600">${isRu ? "Срочные и общие каналы · Фон + Активный экран" : "Urgent & General Channels · Background + Foreground"}</span>
+                <span class="px-2 py-0.5 rounded-md bg-emerald-50 text-emerald-700 font-bold text-[11px] shrink-0">${isRu ? "Без дублей" : "No Duplicates"}</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 3: Linked Cards & Verified Cash -->
+          <div class="card-lift rounded-3xl bg-white border border-slate-200/90 p-6 sm:p-8 shadow-sm flex flex-col justify-between">
+            <div>
+              <div class="flex items-center gap-3.5 mb-4">
+                <div class="w-11 h-11 rounded-xl bg-emerald-50 text-emerald-600 flex items-center justify-center shrink-0">${ICONS.card}</div>
+                <div>
+                  <h3 class="font-display font-bold text-xl text-slate-950">${c[2].title}</h3>
+                  <p class="text-xs font-semibold text-emerald-600">${c[2].tag}</p>
+                </div>
+              </div>
+              <p class="text-sm text-slate-600 leading-relaxed">${c[2].desc}</p>
+            </div>
+            <div class="mt-6 grid grid-cols-2 gap-3">
+              <div class="p-3.5 rounded-2xl bg-slate-50 border border-slate-200">
+                <div class="flex items-center justify-between mb-2">
+                  <span class="text-xs font-bold text-blue-600">${isRu ? "КАРТА / СБП" : "CARD"}</span>
+                  <span class="text-[10px] font-bold text-emerald-700 bg-emerald-50 px-2 py-0.5 rounded-full">${isRu ? "Автосписание" : "Auto-Pay"}</span>
+                </div>
+                <div class="text-xs font-bold text-slate-950">${isRu ? "Мир •••• 4242" : "Visa •••• 4242"}</div>
+                <div class="text-[11px] text-slate-500 mt-0.5">${isRu ? "Оплата в 1 клик и возвраты" : "One-tap pay & instant refunds"}</div>
+              </div>
+              <div class="p-3.5 rounded-2xl bg-slate-50 border border-slate-200">
+                <div class="flex items-center justify-between mb-2">
+                  <span class="text-xs font-bold text-emerald-600">${isRu ? "НАЛИЧНЫЕ" : "CASH"}</span>
+                  <span class="text-[10px] font-bold text-blue-700 bg-blue-50 px-2 py-0.5 rounded-full">${isRu ? "2-сторонний" : "2-Way"}</span>
+                </div>
+                <div class="text-xs font-bold text-slate-950">${isRu ? "Контроль комиссии" : "Commission Lock"}</div>
+                <div class="text-[11px] text-slate-500 mt-0.5">${isRu ? "Учет в кошельке мастера" : "Auto wallet & dispute lock"}</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 4: Dual-Side Reviews -->
+          <div class="card-lift rounded-3xl bg-white border border-slate-200/90 p-6 sm:p-8 shadow-sm flex flex-col justify-between">
+            <div>
+              <div class="flex items-center gap-3.5 mb-4">
+                <div class="w-11 h-11 rounded-xl bg-amber-50 text-amber-600 flex items-center justify-center shrink-0">${ICONS.starFill}</div>
+                <div>
+                  <h3 class="font-display font-bold text-xl text-slate-950">${c[3].title}</h3>
+                  <p class="text-xs font-semibold text-amber-600">${c[3].tag}</p>
+                </div>
+              </div>
+              <p class="text-sm text-slate-600 leading-relaxed">${c[3].desc}</p>
+            </div>
+            <div class="mt-6 p-4 rounded-2xl bg-slate-50 border border-slate-200 space-y-2">
+              <div class="flex items-center justify-between">
+                <div class="flex items-center gap-1 text-amber-500 text-xs font-bold">
+                  <span>★★★★★</span>
+                  <span class="text-slate-950 ml-1">5.0</span>
+                </div>
+                <span class="text-[11px] font-semibold text-emerald-600">${isRu ? "Подтвержденный заказ" : "Verified Order"}</span>
+              </div>
+              <p class="text-xs text-slate-600">
+                ${isRu ? "«Идеальная чистота и точно ко времени. Очень удобно принимать работу по фотоотчету в приложении.»" : '"Spotless finish and right on time. Loved reviewing the after-work photos directly in the app."'}
+              </p>
+              <div class="pt-2 border-t border-slate-200 flex items-center justify-between text-[11px] text-slate-500">
+                <span>${isRu ? "Ответ мастера и компании ✓" : "Worker & Admin Replies ✓"}</span>
+                <span class="text-blue-600 font-semibold">${isRu ? "Апелляция встроена" : "Appeal Ready"}</span>
+              </div>
+            </div>
+          </div>
+        `;
+        }
+
+        function renderProvide() {
+          const t = CONTENT[lang];
+          const icons = [
+            ICONS.palette,
+            ICONS.headphones,
+            ICONS.server,
+            ICONS.store,
+            ICONS.wallet,
+            ICONS.shield,
+          ];
+          document.getElementById("provideGrid").innerHTML = t.provide.items
+            .map(
+              (item, idx) => `
+            <div class="card-lift p-6 sm:p-7 rounded-2xl bg-slate-900/80 border border-white/10 hover:border-emerald-400/40">
+              <div class="w-11 h-11 rounded-xl bg-emerald-500/15 text-emerald-400 flex items-center justify-center mb-5">
+                ${icons[idx]}
+              </div>
+              <h3 class="font-display font-bold text-lg text-white">${item.title}</h3>
+              <p class="mt-2.5 text-sm text-slate-300 leading-relaxed">${item.desc}</p>
+            </div>
+          `,
+            )
+            .join("");
+        }
+
+        function renderFaq() {
+          const t = CONTENT[lang];
+          const list = document.getElementById("faqList");
+          list.innerHTML = t.faq.items
+            .map((item, idx) => {
+              const isOpen = openFaq === idx;
+              return `
+              <div class="bg-white rounded-2xl border border-slate-200/90 overflow-hidden shadow-sm">
+                <button
+                  type="button"
+                  data-faq-idx="${idx}"
+                  class="faq-btn w-full px-5 py-4 text-left flex items-center justify-between gap-4 font-semibold text-sm sm:text-base text-slate-950 hover:bg-slate-50/70 transition-colors"
+                >
+                  <span>${item.q}</span>
+                  <svg class="w-4 h-4 shrink-0 transition-transform duration-200 ${isOpen ? "rotate-180 text-emerald-600" : "text-slate-400"}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m6 9 6 6 6-6"/></svg>
+                </button>
+                <div class="accordion-body ${isOpen ? "open" : ""}">
+                  <div class="accordion-inner">
+                    <div class="px-5 pb-4 pt-3 text-sm text-slate-600 leading-relaxed border-t border-slate-100">
+                      ${item.a}
+                    </div>
+                  </div>
+                </div>
+              </div>
+            `;
+            })
+            .join("");
+
+          list.querySelectorAll(".faq-btn").forEach((btn) => {
+            btn.addEventListener("click", () => {
+              const idx = Number(btn.dataset.faqIdx);
+              openFaq = openFaq === idx ? -1 : idx;
+              renderFaq();
+            });
+          });
+        }
+
+        function renderContactExtras() {
+          const t = CONTENT[lang];
+          document.getElementById("emailDirectLink").href = t.contact.emailHref;
+          document.getElementById("emailBtnLink").href = t.contact.emailHref;
+          document.querySelector("#copyEmailBtn .copy-label").textContent =
+            t.contact.copy;
+          document.querySelector("#copyPhoneBtn .copy-label").textContent =
+            t.contact.copy;
+
+          document.getElementById("demoHighlightsGrid").innerHTML =
+            t.contact.demoHighlights
+              .map(
+                (item) => `
+            <div class="flex items-center gap-2.5 text-sm font-semibold text-slate-100">
+              ${ICONS.checkCircleBright}
+              <span>${item}</span>
+            </div>
+          `,
+              )
+              .join("");
+        }
+
+        function applyLanguage(nextLang) {
+          lang = nextLang;
+          const t = CONTENT[lang];
+          document.documentElement.lang = lang;
+          document.title = t.pageTitle;
+
+          // Update all declarative data-i18n elements
+          document.querySelectorAll("[data-i18n]").forEach((el) => {
+            const val = getNested(t, el.dataset.i18n);
+            if (typeof val === "string") {
+              el.textContent = val;
+            }
+          });
+
+          rotatingPhraseEl.textContent = t.hero.rotatingPhrases[phraseIdx];
+          updateLangButtons();
+          renderHeroKpiChips();
+          renderSim();
+          renderBenefits();
+          renderEcosystem();
+          renderWorkflow();
+          renderFeatures();
+          renderProvide();
+          renderFaq();
+          renderContactExtras();
+        }
+
+        langRuBtn.addEventListener("click", () => applyLanguage("ru"));
+        langEnBtn.addEventListener("click", () => applyLanguage("en"));
+
+        // ====================================================================
+        // 5. KINETIC HERO PHRASE ROTATOR & SIMULATOR AUTO-CYCLE
+        // ====================================================================
+        setInterval(() => {
+          rotatingPhraseEl.classList.remove("phrase-enter");
+          rotatingPhraseEl.classList.add("phrase-exit");
+          setTimeout(() => {
+            phraseIdx = (phraseIdx + 1) % 4;
+            rotatingPhraseEl.textContent =
+              CONTENT[lang].hero.rotatingPhrases[phraseIdx];
+            rotatingPhraseEl.classList.remove("phrase-exit");
+            void rotatingPhraseEl.offsetWidth;
+            rotatingPhraseEl.classList.add("phrase-enter");
+          }, 240);
+        }, 3100);
+
+        const heroSimCard = document.getElementById("heroSimCard");
+        heroSimCard.addEventListener("mouseenter", () => {
+          simPaused = true;
+        });
+        heroSimCard.addEventListener("mouseleave", () => {
+          simPaused = false;
+        });
+
+        setInterval(() => {
+          if (simPaused) return;
+          simStep = (simStep + 1) % 4;
+          renderSim();
+        }, 4200);
+
+        // ====================================================================
+        // 6. ONE-CLICK COPY TO CLIPBOARD (IFRAME-SAFE execCommand)
+        // ====================================================================
+        function copyWithFeedback(text, buttonEl) {
+          try {
+            const ta = document.createElement("textarea");
+            ta.value = text;
+            ta.setAttribute("readonly", "");
+            ta.style.position = "fixed";
+            ta.style.opacity = "0";
+            ta.style.left = "-9999px";
+            document.body.appendChild(ta);
+            ta.select();
+            ta.setSelectionRange(0, text.length);
+            document.execCommand("copy");
+            document.body.removeChild(ta);
+
+            const labelEl = buttonEl.querySelector(".copy-label");
+            const copyIcon = buttonEl.querySelector(".copy-icon");
+            const checkIcon = buttonEl.querySelector(".check-icon");
+
+            buttonEl.classList.remove(
+              "bg-white",
+              "border-slate-200",
+              "text-slate-700",
+            );
+            buttonEl.classList.add(
+              "bg-emerald-50",
+              "border-emerald-400",
+              "text-emerald-700",
+            );
+            copyIcon.classList.add("hidden");
+            checkIcon.classList.remove("hidden");
+            labelEl.textContent = CONTENT[lang].contact.copied;
+
+            clearTimeout(buttonEl._copyTimer);
+            buttonEl._copyTimer = setTimeout(() => {
+              buttonEl.classList.remove(
+                "bg-emerald-50",
+                "border-emerald-400",
+                "text-emerald-700",
+              );
+              buttonEl.classList.add(
+                "bg-white",
+                "border-slate-200",
+                "text-slate-700",
+              );
+              checkIcon.classList.add("hidden");
+              copyIcon.classList.remove("hidden");
+              labelEl.textContent = CONTENT[lang].contact.copy;
+            }, 2200);
+          } catch {
+            // Graceful fallback if clipboard is blocked
+          }
+        }
+
+        document
+          .getElementById("copyEmailBtn")
+          .addEventListener("click", function () {
+            copyWithFeedback("klinciti@yandex.ru", this);
+          });
+
+        document
+          .getElementById("copyPhoneBtn")
+          .addEventListener("click", function () {
+            copyWithFeedback("+7 (987) 000 00-00", this);
+          });
+
+        // ====================================================================
+        // 7. SCROLL REVEAL OBSERVER & INITIAL RENDER
+        // ====================================================================
+        const revealEls = document.querySelectorAll(".reveal");
+        if ("IntersectionObserver" in window) {
+          const observer = new IntersectionObserver(
+            (entries) => {
+              entries.forEach((entry) => {
+                if (entry.isIntersecting) {
+                  entry.target.classList.add("visible");
+                  observer.unobserve(entry.target);
+                }
+              });
+            },
+            { threshold: 0.12 },
+          );
+          revealEls.forEach((el) => observer.observe(el));
+        } else {
+          revealEls.forEach((el) => el.classList.add("visible"));
+        }
+
+        updateHeaderAppearance();
+        applyLanguage("ru");
+      })();
+    </script>
+  </body>
+</html>
